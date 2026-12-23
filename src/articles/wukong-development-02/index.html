@@ -1,0 +1,33 @@
+<p class="article-lead">给游戏加两个新角色，我只说了四句话。动画、配音、开发测试，ChatGPT 自己做完，连不合格的动作也是它自己检查后重做的。</p>
+
+<p>这次加进《孙悟空大战机器人》的，是哪吒和赤擎。比起上一次，制作过程更顺，消耗的 token 也更少了。</p>
+
+<figure class="media media--image"><img src="./media/nezha.png" alt="哪吒角色设定图" width="1536" height="1024" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>哪吒角色设定图。</figcaption></figure>
+
+<figure class="media media--image"><img src="./media/chiqing.png" alt="赤擎角色设定图" width="1536" height="1024" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>赤擎角色设定图。</figcaption></figure>
+
+<p>制作方法没有变，还是上一篇说的“古法手艺”：根据角色设定图制作动作首帧，再用 Grok 生成动作视频，抽帧、抠图，整理成游戏里的动作。</p>
+
+<figure class="media media--image"><img src="./media/task.png" alt="开发时的任务交代与执行计划" width="1576" height="1570" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>开发时的任务交代与执行计划。</figcaption></figure>
+
+<p>不过，这次我在项目的 AGENTS.md 里加了一些指引，告诉 ChatGPT 怎么给子代理选择推理深度。</p>
+
+<p>主代理依然使用 Ultra。子代理就按任务难度来：确定性的操作用工具或低档推理；清楚的局部任务从 medium 开始；涉及复杂关系、关键边界的问题用 high；已知困难的问题，可以直接用更高档。</p>
+
+<p>不要盲目让所有子代理都用最高推理。等待服务、处理的文件多，也不代表需要想得更深。这样做，就是希望减少 token 消耗，也加快速度。</p>
+
+<p>但有一条没有放松：所有推理深度，都要遵守同一套质量标准。</p>
+
+<figure class="media media--image"><img src="./media/guidance.png" alt="项目里的代理与推理深度指引" width="872" height="1228" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>项目里的代理与推理深度指引。</figcaption></figure>
+
+<p>有了之前制作的经验，这次 ChatGPT 也会参考已经记录下来的方法和案例。从根据设定图制作动画、制作配音，到接入游戏、开发测试，整个过程都是它自主完成的，不需要我一步一步带着做。</p>
+
+<p>有些生成的视频，动作不符合要求，它就重做，再检查、再调整。制作过程中的这些问题，它会按照项目里的质量标准自己处理。</p>
+
+<figure class="media media--image"><img src="./media/results.png" alt="开发输出与子代理完成状态" width="648" height="526" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>开发输出与子代理完成状态。</figcaption></figure>
+
+<p>完成以后，我上手试玩。我的意见主要集中在操作和观感上：人物的比例、招式的速度、击打的手感。哪里觉得不对，我提出来，它就马上修改。</p>
+
+<p>这次做下来，我感觉流程比之前更顺了。制作过程中基本不需要我干预，消耗的 token 也更少，效率更高了一些。我主要花时间在最后的试玩上，判断人物看着合不合适、招式打起来顺不顺手。</p>
+
+<p>#AIAgent #ChatGPT #Astra #AINative #游戏开发 #孙悟空大战机器人</p>

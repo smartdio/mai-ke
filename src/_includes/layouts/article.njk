@@ -20,7 +20,7 @@ bodyClass: article-page
 </header>
 
 {% if hero %}
-<figure class="article-hero">
+<figure class="article-hero{% if hero.fit == 'contain' %} article-hero--contain{% endif %}">
   <div class="article-hero__crop">
     <img src="{{ hero.src }}" width="{{ hero.width }}" height="{{ hero.height }}" alt="{{ hero.alt }}" loading="eager" decoding="async" fetchpriority="high" eleventy:widths="480,800,1200" sizes="(max-width: 720px) calc(100vw - 40px), 800px">
   </div>

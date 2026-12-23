@@ -1,0 +1,31 @@
+{
+  "title": "ChatGPT中，计划模式和目标模式有什么区别？",
+  "description": "Plan 和 Goal 用起来好像一样。查过官方说明后，我仍有疑问，社区里也有类似困惑。这篇列出官方说明、社区讨论、大家的体验和我的体验。",
+  "slug": "codex-plan-and-goal",
+  "lang": "zh-CN",
+  "translationKey": "codex-plan-and-goal",
+  "publishedAt": "2026-09-13T04:05:50.981Z",
+  "updatedAt": "2026-09-13T04:05:50.981Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "kicker": "UNSTOPPABLE NOTES · 020",
+  "tags": [
+    "AI Native",
+    "Codex",
+    "计划模式",
+    "Goal",
+    "目标管理",
+    "任务验收",
+    "AI 工作流"
+  ],
+  "hero": {
+    "src": "./media/hero.jpg",
+    "alt": "ChatGPT中，计划模式和目标模式有什么区别？",
+    "caption": "",
+    "fit": "contain",
+    "width": 1920,
+    "height": 1080
+  },
+  "license": "© 麥客不停 / MAI Unstoppable"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "ChatGPT 全自动完成了一次高难度动画剪辑",
+  "description": "生成几秒视频并不难，难的是把 18 段短动作变成一场角色关系正确、节奏连贯的格斗。ChatGPT 从首尾关键帧准备、调用本地 H3，到逐帧检查、选帧、调速、停顿、音效和最终合成，全自动完成了这次动画剪辑试验。",
+  "slug": "chatgpt-automatic-ai-fight-editing",
+  "lang": "zh-CN",
+  "translationKey": "chatgpt-automatic-ai-fight-editing",
+  "publishedAt": "2026-09-20T10:00:00.000Z",
+  "updatedAt": "2026-09-20T10:00:00.000Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "readingMinutes": 5,
+  "projectIds": [],
+  "tags": [
+    "ChatGPT动画",
+    "H3动画",
+    "AI格斗动画",
+    "自动剪辑",
+    "逐帧剪辑",
+    "悟空格斗",
+    "RTX 5060 Ti"
+  ],
+  "license": "CC BY 4.0"
+}

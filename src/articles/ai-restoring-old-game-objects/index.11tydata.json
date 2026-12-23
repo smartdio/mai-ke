@@ -1,0 +1,39 @@
+{
+  "title": "从旧照片到游戏里的旧物件",
+  "description": "用 ChatGPT 修复旧课本、制作黑板报和作文，再用 Blender 还原卜卜星与铁皮铅笔盒。AI 负责制作，我负责选择和纠正。",
+  "slug": "ai-restoring-old-game-objects",
+  "lang": "zh-CN",
+  "translationKey": "ai-restoring-old-game-objects",
+  "publishedAt": "2026-09-08T09:59:15.330Z",
+  "updatedAt": "2026-09-08T09:59:15.330Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "readingMinutes": 6,
+  "kicker": "4Lite 开发故事 ·",
+  "seriesId": "from-memory-to-campus",
+  "seriesOrder": 3,
+  "projectIds": [
+    "4lite"
+  ],
+  "tags": [
+    "AI游戏美术",
+    "旧物还原",
+    "旧照片修复",
+    "贴图制作",
+    "三维建模",
+    "ChatGPT",
+    "GPT Image",
+    "Blender",
+    "4Lite"
+  ],
+  "hero": {
+    "src": "./media/cover.png",
+    "width": 1920,
+    "height": 1080,
+    "alt": "用 AI 还原童年的旧物件",
+    "caption": "旧课本、黑板报、作文、零食袋与铁皮铅笔盒的 AI 制作过程。",
+    "fit": "contain"
+  },
+  "license": null
+}

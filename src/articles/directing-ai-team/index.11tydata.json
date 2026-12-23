@@ -1,0 +1,29 @@
+{
+  "title": "一个人怎么指挥 AI 干活？我的核心 3 点经验",
+  "description": "工作过程有流程，文件成果有规范，AI 沟通有节奏。通过《热血躲避》和 AERA-V 的实际开发，讲述我怎样与 AI 团队合作。",
+  "slug": "directing-ai-team",
+  "lang": "zh-CN",
+  "translationKey": "directing-ai-team",
+  "publishedAt": "2026-09-09T06:03:22.700Z",
+  "updatedAt": "2026-09-09T06:03:22.700Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "kicker": "UNSTOPPABLE NOTES · 017",
+  "tags": [
+    "AI Native",
+    "AI Agent",
+    "4Lite",
+    "工程思维",
+    "人机协作"
+  ],
+  "hero": {
+    "src": "./media/hero.png",
+    "alt": "工作过程有流程，文件成果有规范，AI沟通有节奏",
+    "caption": "",
+    "fit": "contain",
+    "width": 1080,
+    "height": 1440
+  },
+  "license": "© 麥客不停 / MAI Unstoppable"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "我给 ChatGPT 出了个主意，游戏更顺畅了",
+  "description": "我给 ChatGPT 建议按玩家所在教学楼和教室控制绘制，再通过试玩修正简化课桌与墙面。记录《四小》的贴图压缩和性能优化。",
+  "slug": "chatgpt-game-performance",
+  "lang": "zh-CN",
+  "translationKey": "chatgpt-game-performance",
+  "publishedAt": "2026-09-10T04:02:18.308Z",
+  "updatedAt": "2026-09-10T04:02:18.308Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "readingMinutes": 5,
+  "kicker": "4Lite 开发故事 ·",
+  "seriesId": "from-memory-to-campus",
+  "seriesOrder": 4,
+  "projectIds": [
+    "4lite"
+  ],
+  "tags": [
+    "AI Native",
+    "ChatGPT",
+    "游戏性能优化",
+    "贴图压缩",
+    "4Lite"
+  ],
+  "hero": {
+    "src": "./media/cover.png",
+    "width": 1920,
+    "height": 1080,
+    "alt": "我给 ChatGPT 出了个主意，游戏更顺畅了",
+    "caption": "《四小》开发故事04：性能优化。",
+    "fit": "contain"
+  },
+  "license": null
+}

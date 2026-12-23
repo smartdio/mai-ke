@@ -1,0 +1,40 @@
+<p class="lead">AI格斗一复杂，动作和镜头就容易接不上。</p>
+
+<p>这是我刚完成的《哪吒对战星童》格斗动画，也是继《悟空大战赤擎》之后的第二次试验。</p>
+
+<section aria-labelledby="second-experiment">
+  <h2 id="second-experiment" data-index="Section 01">把试验推进到更复杂的动作关系</h2>
+  <p>上一条影片验证了一个基本方法：先由ChatGPT生成动作需要的关键帧，再让本地H3生成短视频，最后由ChatGPT挑选画面、调整时间，并把短素材重新组成完整的打斗。</p>
+  <p>这一次，人物之间的动作关系更复杂，空中和地面的镜头更多。红缨枪、乾坤圈、剑、离子盾和浮空炮需要在不同镜头中保持关系，机位也要随着攻击和反击不断变化。</p>
+</section>
+
+<section aria-labelledby="fifty-clips">
+  <h2 id="fifty-clips" data-index="Section 02">50段短素材组成约43秒成片</h2>
+  <p>最终成片使用了50段短视频素材，长度约43秒。它不是把H3生成的视频依次拼在一起。每段素材都需要重新寻找动作的开始、接触、释放和结束，再通过选帧、跳帧、持帧和时间调整控制节奏。</p>
+</section>
+
+<section aria-labelledby="cost">
+  <h2 id="cost" data-index="Section 03">继续使用本地H3，是为了把试错成本压下来</h2>
+  <p>如果这些动作全部使用按生成时长收费的商用视频模型，即使最后只需要其中一小段，每次也可能需要生成五六秒。再算上动作错误后的重新生成，视频生成费用可能达到数百元。</p>
+  <p>本地H3不按每段视频向平台付费，而且每个动作只需要生成一至两秒级的短片。我想验证的是：能不能把原本可能需要数百元的视频生成费用，换成本地算力和相对少量的ChatGPT token消耗，再通过后期处理做出更完整的效果。</p>
+</section>
+
+<section aria-labelledby="watch-film">
+  <h2 id="watch-film" data-index="Section 04">先看完整成片</h2>
+  <figure class="media media--image">
+    <a href="https://youtu.be/4s7VRxZSq54" target="_blank" rel="noopener noreferrer">
+      <img
+        src="./media/movie-cover.jpg"
+        alt="《哪吒对战星童》完整成片封面，哪吒与星童正在交锋"
+        width="1920"
+        height="1080"
+        loading="lazy"
+        decoding="async"
+        eleventy:widths="640,960,1320"
+        sizes="(max-width: 720px) calc(100vw - 40px), 1100px"
+      >
+    </a>
+    <figcaption>点击封面，在YouTube打开约43秒的《哪吒对战星童》完整成片。</figcaption>
+  </figure>
+  <p>这次先展示结果。后续再分别整理成本对比、详细制作过程，以及动作生成中反复抽卡和修正的问题。</p>
+</section>

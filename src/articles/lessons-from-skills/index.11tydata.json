@@ -1,0 +1,29 @@
+{
+  "title": "我使用 Skills 的八条经验",
+  "description": "按实际需要引入 Skills，从工作中积累经验，并验证和删减旧规则。",
+  "slug": "lessons-from-skills",
+  "lang": "zh-CN",
+  "translationKey": "lessons-from-skills",
+  "publishedAt": "2026-09-08T04:04:38.029Z",
+  "updatedAt": "2026-09-08T04:04:38.029Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "kicker": "UNSTOPPABLE NOTES · 016",
+  "tags": [
+    "AI Native",
+    "AI Agent",
+    "Skills",
+    "ChatGPT",
+    "Codex",
+    "工作流"
+  ],
+  "hero": {
+    "src": "./media/hero.png",
+    "alt": "我使用 Skills 的八条经验：挑选技能拼块放入个人工具箱",
+    "fit": "contain",
+    "width": 1774,
+    "height": 887
+  },
+  "license": "作者原创实践整理，AI辅助文字与视觉制作。"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Dario Amodei 谈编程与 AI：七个观点",
+  "description": "整理 Dario Amodei 访谈中关于写代码、软件工程、职业选择、批判性思维与技能学习的七个观点，附漫画说明。",
+  "slug": "dario-learning-programming",
+  "lang": "zh-CN",
+  "translationKey": "dario-learning-programming",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "kicker": "AI · 编程与学习",
+  "tags": [
+    "AI编程",
+    "软件工程",
+    "编程学习",
+    "人机协作"
+  ],
+  "hero": {
+    "src": "./media/00-cover.png",
+    "alt": "Dario谈编程与AI七个观点封面：女性与AI伙伴眺望开放世界",
+    "caption": "访谈观点整理，漫画为示意。",
+    "fit": "contain",
+    "width": 1086,
+    "height": 1448
+  },
+  "license": "© 麥客不停 / MAI Unstoppable；访谈引述归原来源",
+  "publishedAt": "2026-09-12T05:50:39.106Z",
+  "updatedAt": "2026-09-12T05:50:39.106Z"
+}

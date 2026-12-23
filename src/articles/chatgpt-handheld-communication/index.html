@@ -1,0 +1,71 @@
+<p class="article-lead">我和 ChatGPT 复刻一台八十年代的旧掌机，却卡在了沟通上。我能看出图案该怎么分，却没法向它表达清楚；它提出的标注办法，我也很难操作。</p>
+
+<p>让我惊讶的是，ChatGPT 竟然为我们设计了一种沟通方式，打破了僵局，让复刻继续做了下去。</p>
+
+<p>这台掌机藏在《四小》的教室里。玩家走进校园，找到它，就能打开来玩——这是一个“游戏中的游戏”。</p>
+
+<figure class="media media--image"><img src="./media/00-game-records.png" alt="四小的游戏记录页面，列出校园里的各项玩法和两台神秘掌机" width="1808" height="1163" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>《四小》个人纪录册中的“游戏记录”页。</figcaption></figure>
+
+<p>小时候，有些同学把掌机带到学校，放在课桌书仓里，课间拿出来玩。制作《四小》时，我也想把这样的掌机放进教室，让玩家找到它，拿起来玩。</p>
+
+<p>我和 ChatGPT 先复刻了八十年代的 Nintendo Game &amp; Watch 掌机《Octopus》。玩家控制潜水员躲开章鱼触手，到海底取宝，再返回船上。</p>
+
+<h2 id="section-7">我提出用写实图片还原主机</h2>
+
+<p>第一版里，ChatGPT 用程序画出机身、人物和触手。游戏能操作、能计分，但外观与记忆中的掌机相差很远。</p>
+
+<p>我提出，主机正面可以用一张写实图片。外壳、按钮、玻璃和彩色背景大部分不需要动，保留在底图上就行。</p>
+
+<p>ChatGPT 根据参考制作写实正面图，再把固定背景和活动液晶分开。接下来要解决的，是怎样让屏幕里的图案动起来。</p>
+
+<figure class="media media--image"><img src="./media/01-handheld-appearance.png" alt="ChatGPT 根据参考制作的 Octopus 写实主机正面图" width="1659" height="948" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>制作阶段的写实确认稿，不是原机照片。</figcaption></figure>
+
+<h2 id="section-13">先分清哪些液晶图案应该一起亮</h2>
+
+<p>这种旧掌机的屏幕由固定的液晶图案组成。人物走动、章鱼伸出触手，都是不同位置的图案依次点亮、熄灭形成的。</p>
+
+<p>要复刻这些动作，就得把图案拆成一个个可以独立控制的部分，再用程序决定哪些亮、哪些灭。</p>
+
+<p>这是制作中最难的一步。所有液晶图案同时显示时，一些轮廓挤在一起，局部模糊、粘连。ChatGPT 能分出一部分，但有些地方分不清。例如章鱼触手附近的几块像素，究竟属于哪一条触手；还有一些看起来像触手的图形，其实属于被抓住的潜水员。</p>
+
+<p>这些地方需要我帮它辨认。但我看得出来，还得找到办法告诉它。</p>
+
+<h2 id="section-18">ChatGPT 让我圈选，小像素却很难标清</h2>
+
+<p>ChatGPT 先提出，让我在图上圈出属于同一条触手、同一个图案的像素。</p>
+
+<p>我试着标注，发现这对人也有困难。有些像素很小，彼此又靠得近，即使用线圈选，也很难标清楚。</p>
+
+<figure class="media media--image"><img src="./media/02-user-circle-markup.jpg" alt="用户在分色图上圈选并标注宝物和需要合并的图案" width="2360" height="1640" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>制作过程中保留的圈选标注。</figcaption></figure>
+
+<p>于是，ChatGPT 又提出一个办法：用颜色区分。属于同一个图案的像素填同一种颜色，需要分别控制的图案用不同颜色。</p>
+
+<p>这样，即使几块像素没有连在一起，只要颜色相同，它就知道这些部分应该归在一起。</p>
+
+<h2 id="section-25">它先填色，我再修改和补齐</h2>
+
+<p>ChatGPT 先把自己能区分的部件区域填好颜色，再把初步分色图交给我。</p>
+
+<figure class="media media--image"><img src="./media/03-early-auto-color.png" alt="ChatGPT 生成的早期自动分色候选图" width="603" height="405" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>早期自动分色候选。</figcaption></figure>
+
+<p>我用一个修图工具修改、补齐分组。分错的部分换一种颜色，同属一个图案的部分填成同色。我很快就完成了这轮填色。这也是整个游戏开发过程中，我唯一亲自做的修图工作。</p>
+
+<figure class="media media--image"><img src="./media/04-user-recolor.png" alt="用户第二轮人工填色修改的液晶图案" width="2412" height="1620" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>第二轮人工填色修改源图。</figcaption></figure>
+
+<p>被章鱼抓住的潜水员就是一个例子。ChatGPT 把其中几块图形归到了触手里，我把它们重新分出来。潜水员的身体需要保持显示，两组腿轮流亮起，才能形成挣扎的动作，所以这些部分也要分开标记。</p>
+
+<figure class="media media--image"><img src="./media/05-tentacle-markup.jpg" alt="制作过程中用于确认四条触手分组的人工标注图" width="2830" height="1933" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"></figure>
+
+<p>颜色成了我们共同的语言。我用颜色表达哪些像素属于同一个图案，ChatGPT 按颜色处理，不必再根据距离猜它们的关系。</p>
+
+<h2 id="section-35">ChatGPT 按分色结果切图、制作动画</h2>
+
+<p>我把改好的图交回去，ChatGPT 按颜色提取各个部分，生成透明液晶图案，检查有没有重叠、遗漏，再把它们接入游戏。</p>
+
+<p>我不用手工裁出七十多张小图。它根据分色结果完成切分，再按照人物位置、触手伸缩和碰撞状态，控制相应图案的显示与隐藏。</p>
+
+<p>放进游戏后，我继续试玩，指出图案对位和动作的问题，它再修改。那台掌机开始能在校园里被找到、打开和游玩。</p>
+
+<figure class="media media--image"><img src="./media/06-game-screenshot.png" alt="Octopus 掌机在四小中的游戏运行画面" width="1280" height="720" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>项目留存的游戏运行截图。</figcaption></figure>
+
+<p>这次让我惊讶的，是 ChatGPT 能提出一种和人沟通的方案。圈选不好操作，它就改用填色，还先完成自己能辨认的部分。我接着校正，它再完成切图和程序。我们用这张分色图，把各自遇到的难题接起来解决了。</p>

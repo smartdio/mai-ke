@@ -1,0 +1,69 @@
+<p class="article-lead">一块普通显卡，跑起了 MiniMax H3。用它，我实现了视频自由。</p>
+
+<p>SeeDance 太贵，Grok 额度不足，而一个游戏可能需要几百段视频。我需要的不是再买一份额度，而是增加一个可以自己掌握的生成入口。</p>
+
+<p>我决定使用现有 Windows 主机运行 H3。安装、下载、排错和验收这些重活，交给 ChatGPT 执行；我负责选择运行方案，并判断最后的结果能不能用。</p>
+
+<h2 id="chatgpt-controls-windows">ChatGPT 从 Mac 控制 Windows 完成安装</h2>
+
+<p>ChatGPT 通过已经配置好的远程入口连接 Windows，先用 PowerShell 检查显卡、内存、磁盘和 WSL，再进入 WSL 里的 Ubuntu 继续工作。</p>
+
+<p>Windows 负责远程入口、WSL 配置和按需启动任务；Ubuntu 负责 ComfyUI、Python 环境、模型文件和视频输出。ChatGPT 在两层系统之间执行命令、读取结果、修改配置，完成 ComfyUI、MiniMax H3、工作流和启动脚本的整套安装。</p>
+
+<p>我不用守在 Windows 电脑前逐项点击，也不用告诉它下一步按哪个按钮。我的工作是给出目标和作出选择，AI 继续完成可以验证的步骤。</p>
+
+<h2 id="run-21gb-model-on-16gb-vram">16GB 显存怎样运行约 21GB 的模型</h2>
+
+<p>这台主机使用 RTX 5060 Ti 16GB、i5-12600KF 和 64GB 内存。H3 扩散模型约 20.97GB，不能完整放进 16GB 显存。</p>
+
+<p>ChatGPT 采用量化模型，再调整 WSL 内存和交换空间，把一部分模型卸载到 CPU 内存。普通消费级显卡因此可以把模型加载起来，但代价是更依赖内存，生成速度也不会像高端显卡那样快。</p>
+
+<p>这个选择不是 AI 替我决定的。我接受速度和内存上的取舍，因为这套配置的目标是建立可用的本地生成入口，不是追求单次测试的最快成绩。</p>
+
+<h2 id="downloads-and-on-demand-startup">模型下载校验和按需启动决定环境能否长期使用</h2>
+
+<p>整套模型文件约 44.43GB。文件大、下载时间长，中途断开后从头再来很浪费时间。ChatGPT 设置断点续传，完成后逐一校验，避免等到生成时才发现文件损坏。</p>
+
+<p>远程连接退出后，WSL 还可能随空闲会话停止，ComfyUI 也会中断。ChatGPT 增加了按需启动的 Windows 计划任务：需要生成时维持服务，不使用时不让模型开机就长期占用资源。</p>
+
+<p>这两个问题不如“模型成功加载”显眼，却直接决定以后能不能反复使用。</p>
+
+<h2 id="validate-with-a-complete-video">生成完整视频，才算安装完成</h2>
+
+<p>ComfyUI 页面能够打开，只能证明服务启动了，不能证明整条视频生成链路可用。</p>
+
+<p>ChatGPT 先做小尺寸测试，检查模型加载、GPU 算子、视频和音频输出。随后生成了一段 608×352、124 帧的验收片；该次 ComfyUI 执行约 55 秒，成片画面和音频都能完整解码。</p>
+
+<p>测试完成后，它又释放模型资源，检查显存是否回落。到这一步，安装才算通过验收。</p>
+
+<h2 id="local-video-entry">我得到的是一个由 AI 执行的本地入口</h2>
+
+<p>最终结果不只是一个安装目录，而是一套可以启动、检查、生成和停止的工作方式。模型、参数、工作流、源文件和输出都能保留下来。</p>
+
+<p>本地运行仍有时间和硬件成本。它解决的不是“视频从此免费”，而是让我多了一个自己控制的选择：我决定采用什么方案、什么结果可以进入项目；ChatGPT 负责安装、等待、排错和技术验收。</p>
+
+<p>环境跑通后，下一步就是测试它的实际生成性能。下一篇，我会用同一个两秒动作测试三档分辨率的生成时间，并展示星童动作进入游戏正式制作的结果。</p>
+
+<p>#麥客不停 #MiniMaxH3 #ChatGPT #ComfyUI #本地AI #WindowsGPU #AI视频 #图生视频 #Astra</p>
+
+<h2 id="video">视频讲解</h2>
+
+<figure class="media media--video">
+  <video controls playsinline preload="metadata" poster="./media/hero.jpg">
+    <source src="./media/movie.mp4" type="video/mp4">
+    <track kind="captions" src="./media/captions.zh-CN.vtt" srclang="zh-CN" label="中文" default>
+    <p><a href="./media/movie.mp4">打开视频</a></p>
+  </video>
+  <figcaption>约 63 秒。画面包含显卡、游戏片段、Windows 远程操作、ComfyUI 界面和工作流；配音、字幕与音乐由 AI 辅助制作。</figcaption>
+</figure>
+
+<details class="media-transcript">
+  <summary>阅读视频文字稿</summary>
+  <p>一块普通显卡，跑起了 MiniMax H3。用它，我实现了视频自由。</p>
+  <p>有 AI 了，安装的重活当然交给 AI。它从 Mac 连接 Windows，检查显卡、内存、磁盘和 WSL，再进入 Ubuntu，安装 ComfyUI、模型、工作流和启动脚本。</p>
+  <p>H3 模型大约二十一 GB，显卡只有十六 GB 显存，就换量化模型，把一部分卸载到 CPU 内存。四十四 GB 文件怕中断，就断点续传，下载后逐一校验。远程退出可能让 WSL 停止，就增加按需启动任务。</p>
+  <p>最后，ChatGPT 生成了一段带画面、带声音的验收片，确认模型加载、生成、解码和资源释放全部通过。</p>
+  <p>我负责确定目标、选择方案和判断结果；ChatGPT 负责安装、排错和验收。用一块普通消费级显卡，我多了一个掌握在自己手里的视频生成入口。</p>
+</details>
+
+<p><a href="https://youtu.be/6j6AoaNMeEc">在 YouTube 打开本期视频</a></p>

@@ -1,0 +1,31 @@
+{
+  "title": "四句话，让 ChatGPT 给《孙悟空大战机器人》加了两个角色",
+  "description": "新增哪吒和赤擎：沿用角色动画制作方法，为子代理补充推理深度指引，让ChatGPT自主开发、检查和返工，减少token消耗。",
+  "slug": "wukong-development-02",
+  "lang": "zh-CN",
+  "translationKey": "wukong-development-02",
+  "publishedAt": "2026-09-11T12:02:15.722Z",
+  "updatedAt": "2026-09-11T12:02:15.722Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "kicker": "孙悟空大战机器人 · 开发记录02",
+  "projectIds": [],
+  "tags": [
+    "AI Agent",
+    "ChatGPT",
+    "Astra",
+    "AI Native",
+    "游戏开发",
+    "孙悟空大战机器人"
+  ],
+  "hero": {
+    "src": "./media/cover.jpg",
+    "width": 1920,
+    "height": 1080,
+    "alt": "同样的工作量，token更少，做得更快",
+    "caption": "新增哪吒与赤擎的开发记录。",
+    "fit": "contain"
+  },
+  "license": null
+}

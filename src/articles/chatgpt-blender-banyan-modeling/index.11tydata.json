@@ -1,0 +1,36 @@
+{
+  "title": "ChatGPT+Blender，理想的3D建模搭配",
+  "description": "一棵榕树的AI建模过程，从参考图到Blender模型",
+  "slug": "chatgpt-blender-banyan-modeling",
+  "lang": "zh-CN",
+  "translationKey": "chatgpt-blender-banyan-modeling",
+  "publishedAt": "2026-09-07T08:40:18.324Z",
+  "updatedAt": "2026-09-07T08:40:18.324Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "readingMinutes": 5,
+  "kicker": "4Lite 开发故事 ·",
+  "seriesId": "from-memory-to-campus",
+  "seriesOrder": 2,
+  "projectIds": [
+    "4lite"
+  ],
+  "tags": [
+    "AI Native",
+    "AI Agent",
+    "ChatGPT",
+    "Blender",
+    "4Lite",
+    "人机协作"
+  ],
+  "license": null,
+  "hero": {
+    "fit": "contain",
+    "src": "./media/banyan-cover-16x9.png",
+    "width": 1920,
+    "height": 1080,
+    "alt": "ChatGPT+Blender，理想的3D建模搭配",
+    "caption": "一棵榕树的AI建模过程，从参考图到Blender模型"
+  }
+}

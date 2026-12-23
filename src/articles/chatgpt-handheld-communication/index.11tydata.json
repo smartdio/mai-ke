@@ -1,0 +1,37 @@
+{
+  "title": "我和 ChatGPT 沟通卡住后，它竟然设计了一种沟通方式",
+  "description": "我和 ChatGPT 复刻一台八十年代的掌机，却卡在了图案归属的表达上。它提出新的沟通方式，我们接力完成液晶图案的切分，把掌机放进《四小》的教室。",
+  "slug": "chatgpt-handheld-communication",
+  "lang": "zh-CN",
+  "translationKey": "chatgpt-handheld-communication",
+  "publishedAt": "2026-09-11T04:02:00.056Z",
+  "updatedAt": "2026-09-11T04:02:00.056Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "readingMinutes": 5,
+  "kicker": "4Lite 开发故事 ·",
+  "seriesId": "from-memory-to-campus",
+  "seriesOrder": 5,
+  "projectIds": [
+    "4lite"
+  ],
+  "tags": [
+    "AI Agent",
+    "AI Native",
+    "ChatGPT",
+    "人机协作",
+    "掌机复刻",
+    "液晶图案分色",
+    "4Lite"
+  ],
+  "hero": {
+    "src": "./media/cover.jpg",
+    "width": 1920,
+    "height": 1080,
+    "alt": "我和 ChatGPT 沟通卡住后，它竟然设计了一种沟通方式",
+    "caption": "《四小》开发故事05：复刻八十年代掌机。",
+    "fit": "contain"
+  },
+  "license": null
+}

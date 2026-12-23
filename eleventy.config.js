@@ -1,5 +1,7 @@
 import rssPlugin from "@11ty/eleventy-plugin-rss";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 
 const buildNow = new Date();
 const publishingTimeZone = "Asia/Shanghai";
@@ -13,6 +15,9 @@ function isPublished(item) {
 }
 
 export default function (eleventyConfig) {
+  eleventyConfig.addGlobalData("siteCssVersion", () =>
+    createHash("sha256").update(readFileSync("src/assets/styles/site.css")).digest("hex").slice(0, 12)
+  );
   eleventyConfig.addPlugin(rssPlugin);
   eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
     formats: ["avif", "webp", "auto"],

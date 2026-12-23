@@ -1,0 +1,31 @@
+{
+  "title": "我用本地H3完成了更复杂的哪吒格斗动画",
+  "description": "AI格斗一复杂，动作和镜头就容易接不上。《哪吒对战星童》延续了ChatGPT生成关键帧、本地H3生成短素材、ChatGPT重新选帧和调整节奏的方法，并把试验推进到更复杂的人物关系、武器和镜头转接。",
+  "slug": "local-h3-nezha-fight-animation",
+  "lang": "zh-CN",
+  "translationKey": "local-h3-nezha-fight-animation",
+  "publishedAt": "2026-09-20T12:03:15.929Z",
+  "updatedAt": "2026-09-20T12:03:15.929Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "readingMinutes": 2,
+  "projectIds": [],
+  "tags": [
+    "哪吒对战星童",
+    "AI格斗动画",
+    "H3动画",
+    "ChatGPT动画",
+    "本地AI视频",
+    "低成本动画"
+  ],
+  "hero": {
+    "src": "./media/hero.jpg",
+    "alt": "哪吒与星童交锋的动画封面，标题为哪吒对战星童，右上角带有麥客不停 Logo",
+    "caption": "《哪吒对战星童》：50段本地H3短素材组成的约43秒格斗动画。",
+    "fit": "cover",
+    "width": 1920,
+    "height": 1080
+  },
+  "license": "CC BY 4.0"
+}

@@ -1,0 +1,44 @@
+<p class="lead">前言：这个系列记录我与一组 AI Agent 用十来天的核心开发时间，把记忆中的 1980 年代小学校园还原为一个完整、可玩的三维世界。我负责回忆、判断和验收，具体的绘图、建模与开发由 ChatGPT 完成。这一篇讲大榕树：为什么图生三维没有成功，以及人怎样在 ChatGPT 提供的 Blender 方案中作出选择。</p>
+<p>校园里的大榕树长在教师宿舍前。树干怎样分叉，主枝朝哪里伸展，树冠有多宽，板根和气根是什么形状，我一眼就能看出对不对。</p>
+
+<p>ChatGPT 根据我的口述和参考图制作了概念图。树冠横向舒展，主干由多股根干融合，下部有板根和石灰圈，树下是小土墩和一圈残缺的旧石块。</p>
+
+<figure class="media media--image"><img src="./media/banyan-tree-concept.png" width="1396" height="1127" alt="ChatGPT 根据口述和参考方向制作的大榕树概念图" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>这是为建模生成的设定图，不是校园大榕树的历史照片。</figcaption></figure>
+<p>第一种做法是把概念图交给腾讯混元 3D。</p>
+
+<p>生成结果没有形成树叶。树冠变成一组向外放射的枝条，枝条表面带着绿色纹理，树干和底座也变了形。</p>
+
+<figure class="media media--image"><img src="./media/hunyuan-3d-banyan-failed-attempt.png" width="2670" height="2320" alt="腾讯混元 3D 根据概念图生成的大榕树模型，只有枝干和绿色表面，没有形成树叶" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>这是当时混元 3D 生成结果的原始截图。</figcaption></figure>
+<p>这样的整体模型很难局部修改。我们改用 Blender，由 ChatGPT 分别制作主干、枝条、板根、气根、树冠、土墩和石圈。</p>
+
+<p>早期 Blender 模型已经有完整树体，但树冠还是一团团圆形体块，枝条和树叶的关系很简单。</p>
+
+<figure class="media media--image"><img src="./media/banyan-v01.png" width="900" height="900" alt="大榕树早期的 Blender 模型" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>早期模型已有完整树体，但枝条和树叶仍很简化。</figcaption></figure>
+<p>接下来最难的是树叶。</p>
+
+<p>ChatGPT 知道很多种做法。它尝试过平面叶片卡、复合叶团、交叉卡片、放射切片、横向切片、扇形和外壳式树冠。</p>
+
+<p>我看到横向切片，觉得像几层绿色圆盘；放射结构像一圈扇子；外壳式树冠又像鱼鳞。ChatGPT 根据这些反馈继续调整。最后采用沿枝条布置叶团的方式：先让主枝和细枝连接起来，再把叶团放到枝条中段、外段和枝梢。</p>
+
+<p>叶片贴图也由 ChatGPT 生成。它没有从素材网站下载现成树叶，而是制作了整冠切片、复合叶团和沿枝叶团等透明图集。4Lite 中其他美术素材也由 ChatGPT 制作。</p>
+
+<figure class="media media--image"><img src="./media/chatgpt-full-crown-slices.png" width="1254" height="1254" alt="ChatGPT 生成的整冠切片透明贴图" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>整冠切片候选</figcaption></figure>
+<figure class="media media--image"><img src="./media/chatgpt-complete-leaf-clumps.png" width="1254" height="1254" alt="ChatGPT 生成的复合叶团透明贴图" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>复合叶团候选</figcaption></figure>
+<figure class="media media--image"><img src="./media/chatgpt-along-branch-leaf-clusters.png" width="1024" height="1024" alt="ChatGPT 生成的沿枝叶团透明贴图" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>最终采用的沿枝叶团</figcaption></figure>
+<p><em>这些贴图都由 ChatGPT 生成。前两种用于方案比较，第三种进入最终模型。</em></p>
+
+<p>ChatGPT 把贴图放进树冠，我比较叶片大小、疏密、透光和枝叶关系，再选择方向。它按我的判断调整图集、透明边缘、受光和阴影。</p>
+
+<p>贴图生成之后，还要在 Blender 中处理 UV，也就是规定图片的哪一部分对应模型的哪一块表面。叶片卡片要对应图集中的叶团，树皮则要沿着树干和板根铺开。图画得好，贴上去未必合适。</p>
+
+<p>UV 是这次制作中 ChatGPT 比较吃力的环节。树皮先尝试过重复铺贴和调整 UV 缩放，后来改用整根树干的专用贴图。ChatGPT 编写 Blender 脚本，恢复原有 UV 展开，统一各块展开面的比例并重新排布，再按树干的周向和高度投射它生成的树皮图，把颜色烘焙到模型的 UV 图集上。我看模型上的纹理效果，提出修改，它继续调整，最后才把贴图对应好。</p>
+
+<figure class="media media--image"><img src="./media/blender-trunk-uv-workspace.png" width="4096" height="2180" alt="Blender UV 编辑界面，左侧为树皮图集与 UV 展开，右侧为带材质的大榕树模型" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>重新打开最终源文件补拍的 UV 编辑界面，不是开发当时的原始截图。</figcaption></figure>
+<p>模型还要放回校园。独立预览中的树冠看起来完整，进入场景后可能遮住教师宿舍，也可能让操场显得太小。ChatGPT 调整树高、冠幅和枝叶分布，我在校园视角中继续判断。</p>
+
+<figure class="media media--image"><img src="./media/banyan-tree-blender-model-v42.png" width="1200" height="1200" alt="ChatGPT 在 Blender 中完成的大榕树模型" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>最终模型采用沿枝条布置叶团的方式，并重做了主干、板根、气根和石圈。</figcaption></figure>
+<figure class="media media--image"><img src="./media/banyan-production-process.png" width="1024" height="1536" alt="榕树从参考图、概念图、混元尝试到 Blender 调整及最终成型的过程示意" loading="lazy" decoding="async" eleventy:widths="640,960,1320" sizes="(max-width: 720px) calc(100vw - 40px), 1100px"><figcaption>制作过程示意；部分中间画面由 AI 复现，最终模型使用真实渲染图。</figcaption></figure>
+<p><strong>AI 无法取代人的审美，AI 也无法取代人的感受。</strong></p>
+
+<p>在线体验：<a href="https://4lite.vercel.app">https://4lite.vercel.app</a></p>
+

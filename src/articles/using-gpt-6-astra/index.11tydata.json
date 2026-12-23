@@ -1,0 +1,29 @@
+{
+  "title": "使用GPT-6 Astra 的指引",
+  "description": "明确交付目标、给足相关材料、写清自主执行范围，并及时纠正方向。",
+  "slug": "using-gpt-6-astra",
+  "lang": "zh-CN",
+  "translationKey": "using-gpt-6-astra",
+  "publishedAt": "2026-09-07T17:11:53.463Z",
+  "updatedAt": "2026-09-07T17:11:53.463Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "kicker": "UNSTOPPABLE NOTES · 015",
+  "tags": [
+    "AI Native",
+    "AI Agent",
+    "GPT-6 Astra",
+    "OpenAI",
+    "人机协作"
+  ],
+  "hero": {
+    "src": "./media/hero.png",
+    "alt": "使用GPT-6 Astra 的指引：目标、材料、执行范围与方向纠正",
+    "caption": "来自OpenAI官方的《Using GPT‑6 Astra》；中文整理与实践归纳。",
+    "fit": "contain",
+    "width": 1080,
+    "height": 1440
+  },
+  "license": "原始文档权利归 OpenAI；本文为中文整理与实践归纳。"
+}

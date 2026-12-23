@@ -1,0 +1,29 @@
+{
+  "title": "升级 GPT-6 Astra 后，如何整理 Skills 和提示词",
+  "description": "按官方文章整理五项方法：Skill使用条件、按需读取流程、项目规则、自主执行范围与完成标准，并附我让Codex检查Skills的做法。",
+  "slug": "reorganizing-skills-and-prompts",
+  "lang": "zh-CN",
+  "translationKey": "reorganizing-skills-and-prompts",
+  "publishedAt": "2026-09-12T05:03:45.145Z",
+  "updatedAt": "2026-09-12T05:03:45.145Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "kicker": "UNSTOPPABLE NOTES · 019",
+  "tags": [
+    "AI Native",
+    "Codex",
+    "Skills",
+    "提示词",
+    "Agent工作流"
+  ],
+  "hero": {
+    "src": "./media/hero.jpg",
+    "alt": "升级 GPT-6 Astra 后，如何整理 Skills 和提示词",
+    "caption": "",
+    "fit": "contain",
+    "width": 1920,
+    "height": 1080
+  },
+  "license": "© 麥客不停 / MAI Unstoppable"
+}

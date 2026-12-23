@@ -1,0 +1,80 @@
+<blockquote>
+<p>前言：这个系列记录我与 AI Agent 把记忆中的 1980 年代小学校园还原成可玩的三维世界。前两篇讲校园怎样搭起来，以及大榕树怎样制作。这一篇讲 AI 怎样制作旧课本、黑板报、作文、零食袋和铁皮铅笔盒。</p>
+</blockquote>
+<p>校园建筑完成后，我让 AI 制作教室里的旧物件：语文书、黑板报、带红笔批改的作文纸、卜卜星零食和铁皮铅笔盒。</p>
+<p>这些游戏美术素材的制作都由 AI 完成。我提供记忆、要求和判断，ChatGPT 与 Hermes 搜索参考，ChatGPT 再修复图片、创作图案、制作贴图，并在需要时用 Blender 建模，最后把结果放进校园。</p>
+<h2>AI 帮我搜索，我负责选择</h2>
+<p>第一步是让 ChatGPT 或 Hermes 使用 Ego Browser，在网上搜索相关旧物件的参考照片。</p>
+<p>它们打开搜索结果，我查看图片，选择符合记忆的参考。课本封面上的人物、零食包装的图案、铅笔盒内盖的乘法口诀，都在这一步确认。选好之后，再交给 ChatGPT 制作。</p>
+<p>搜索到的照片有的只有几百像素，有的拍得歪斜，有的把几本书拼在一起，需要修复后才能用作游戏贴图。</p>
+<h2>GPT Image 把低清旧照片变成游戏素材</h2>
+<p>我使用 ChatGPT 的 Image Gen，也就是 GPT Image 图像功能，按选定的参考逐件还原高清图片。</p>
+<p>处理旧课本时，我要求它保留人物、姿势、标题和封面布局，校正透视，去掉周围的桌面和相邻书本，输出正面的封面图。</p>
+<table class="image-comparison">
+<thead>
+<tr>
+<th>搜集到的旧课本参考</th>
+<th>ChatGPT 还原后的封面</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img src="./media/01-textbook-reference.png" alt="旧语文第五册封面参考，原图为395×506像素" width="395" height="506" loading="lazy" decoding="async"></td>
+<td><img src="./media/02-textbook-restored.png" alt="ChatGPT根据参考还原的语文第五册封面，整理后的高清母版为1558×2000像素" width="1558" height="2000" loading="lazy" decoding="async"></td>
+</tr>
+</tbody>
+</table>
+<p><em>左图是保存下来的参考图片，右图是 AI 修复后整理的高清母版。封面的主要人物、标题和构图仍沿用参考。</em></p>
+<p>GPT Image 在这批旧图修复中的表现让我满意。上面的语文书封面保留了头顶水果篮的女孩、标题和配色，整理后的高清母版用于制作游戏中的课本。</p>
+<p>旧课本图片和部分旧照片的处理，基本都是 ChatGPT 自动批量完成的。我选好参考、说明要求后，它就按这些要求逐张制作，保留高清母版，再处理尺寸和格式，输出游戏需要的版本。</p>
+<p>我主要看结果，指出需要修改的地方，不用逐张修图、调整尺寸或导出文件。这一批素材没有花我太多功夫，制作过程对我来说很轻松。</p>
+<h2>让 ChatGPT 写一篇八十年代的小学生作文</h2>
+<p>黑板报和作文由 ChatGPT 按八十年代的风格重新创作。</p>
+<p>我让它参考当年的主题、分栏、粉笔颜色和手绘装饰，制作教室后墙的黑板报。它以“欢迎新学期”为标题，配上打开的书、火箭、星星和粉笔花边。</p>
+<p><img src="./media/03-blackboard-generated.png" alt="ChatGPT按照年代特征重新创作的“欢迎新学期”黑板报" width="2048" height="768" loading="lazy" decoding="async"></p>
+<p><em>这是新创作的黑板报贴图预览，不是历史黑板报照片。标题、分栏和粉笔插画用于表达年代感，小字主要作为远景粉笔笔画处理。</em></p>
+<p>作文部分，我让 ChatGPT 按八十年代小学生的口吻写作，再做成方格纸上的手写作文，模仿铅笔字迹、涂改痕迹和老师的红笔批改。它按这些要求生成了作文页，文字和纸面效果一起完成。</p>
+<p><img src="./media/04-composition-postman.png" alt="ChatGPT重新创作的“我的理想”作文页，包含方格纸、铅笔字、红笔批改和评语" width="1058" height="1486" loading="lazy" decoding="async"></p>
+<p><em>作文内容和纸面效果均由 AI 按年代风格新制作，不是历史原稿。</em></p>
+<p>作业本封面先由 ChatGPT 生成插画，留出文字区域，再用程序排上“语文练习本”和“年级、班别、座号、姓名”。</p>
+<h2>ChatGPT 做贴图，用 Blender 还原一包卜卜星</h2>
+<p>卜卜星需要做成三维包装袋，供玩家拿起来查看。ChatGPT 根据搜索选定的旧照片制作包装贴图，再用 Blender 制作袋身。</p>
+<p><img src="./media/06-snack-front-texture.png" alt="用于卜卜星三维模型的正面包装贴图" width="1281" height="1228" loading="lazy" decoding="async"></p>
+<p><em>这是制作模型使用的包装贴图，不是最初搜索到的旧照片。</em></p>
+<p>ChatGPT 把正背面贴图放到模型上。我检查袋身鼓起的程度、边缘收拢的形状和整体轮廓，让它调整了几次。</p>
+<table class="image-comparison">
+<thead>
+<tr>
+<th>较早的包装模型</th>
+<th>后续调整的包装模型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img src="./media/08-snack-model-v01.png" alt="卜卜星较早的Blender模型预览" width="900" height="900" loading="lazy" decoding="async"></td>
+<td><img src="./media/09-snack-model-v02.png" alt="卜卜星后续调整的Blender模型预览" width="900" height="900" loading="lazy" decoding="async"></td>
+</tr>
+</tbody>
+</table>
+<p><em>制作过程中保存的两版模型预览，展示袋身起伏和边缘形状的变化。</em></p>
+<p>模型确认后，ChatGPT 将它放进教室，接入物件查看器。玩家可以拿起来翻看正背面。</p>
+<p><img src="./media/10-snack-game-viewer.png" alt="卜卜星在游戏物件查看器中的效果" width="3260" height="2116" loading="lazy" decoding="async"></p>
+<p><em>项目中保存的游戏查看器截图。</em></p>
+<h2>铅笔盒不像，我让 ChatGPT 换一种建模方法</h2>
+<p>铁皮铅笔盒的贴图也由 ChatGPT 制作。建模时，它最初用简单几何体拼接盒身和盒盖，没有做出薄铁皮一体成形的轮廓。</p>
+<p>参考照片中的盒身和盒盖各是一件连续薄壳，有圆角、侧壁和卷边。模型需要做出这些结构。</p>
+<p>我告诉它，要直接处理网格，用布尔运算把盒体做成连续薄壳。</p>
+<p>ChatGPT 按这个方法重建盒身和盒盖，处理卷边、圆角和铰链。</p>
+<p><img src="./media/13-pencil-box-blender-open.png" alt="ChatGPT在Blender中制作的连续薄壳铅笔盒，展示打开后的盒身、盒盖和铰链" width="1200" height="700" loading="lazy" decoding="async"></p>
+<p><em>制作阶段的 Blender 模型预览，用于观察结构；金属颜色后来仍继续调整。</em></p>
+<p>我再根据模型效果，让它调整金属颜色、反光、印花和使用痕迹。盒盖图案贴合圆角，内盖放上乘法口诀，盒盖绕铰链轴开合。</p>
+<p><img src="./media/19-pencil-box-flower-game-closed.png" alt="游戏查看器中的花仙子铁皮铅笔盒，展示盒盖印花、圆角和金属盒身" width="1600" height="1000" loading="lazy" decoding="async"></p>
+<p><img src="./media/20-pencil-box-wukong-game-closed.png" alt="游戏查看器中的孙悟空铁皮铅笔盒" width="1600" height="1000" loading="lazy" decoding="async"></p>
+<p><img src="./media/21-pencil-box-black-cat-game-closed.png" alt="游戏查看器中的黑猫警长铁皮铅笔盒" width="1600" height="1000" loading="lazy" decoding="async"></p>
+<p>接入游戏后，玩家可以查看、旋转和开合这只铅笔盒。</p>
+<p><img src="./media/16-pencil-box-game-viewer.png" alt="铁皮铅笔盒在游戏查看器中打开的效果" width="1280" height="720" loading="lazy" decoding="async"></p>
+<p><em>游戏查看器截图，展示调整后的金属颜色、连续盒体和内盖图案。</em></p>
+<p><a href="https://youtu.be/p6RRIK0Zfig" target="_blank" rel="noopener noreferrer">观看 60 秒制作过程视频（含旁白）</a></p>
+<p>在线体验：<a href="https://4lite.vercel.app">https://4lite.vercel.app</a></p>
+<p>内容标签：#AI游戏美术 #旧物还原 #旧照片修复 #贴图制作 #三维建模 #八十年代童年</p>
+<p>工具与系列标签：#ChatGPT #GPTImage #Blender #EgoBrowser #Hermes #人机协作 #4Lite #麥客不停</p>

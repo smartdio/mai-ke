@@ -1,0 +1,32 @@
+{
+  "title": "视频自由(1)，ChatGPT 安装 MiniMax H3",
+  "description": "我让ChatGPT从Mac控制Windows主机，完成ComfyUI、MiniMax H3及工作流安装，解决显存、模型下载校验和按需启动问题，并用完整样片验收本地视频生成链路。",
+  "slug": "installing-minimax-h3-on-windows",
+  "lang": "zh-CN",
+  "translationKey": "installing-minimax-h3-on-windows",
+  "publishedAt": "2026-09-14T14:11:05.000Z",
+  "updatedAt": "2026-09-14T14:11:05.000Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "kicker": "UNSTOPPABLE NOTES · 021",
+  "tags": [
+    "MiniMax H3",
+    "ChatGPT",
+    "ComfyUI",
+    "本地AI",
+    "Windows GPU",
+    "AI视频",
+    "游戏开发",
+    "Astra"
+  ],
+  "hero": {
+    "src": "./media/hero.jpg",
+    "alt": "视频自由第一篇：ChatGPT在Windows普通消费级显卡上安装MiniMax H3",
+    "caption": "一块普通消费级显卡，跑起了 MiniMax H3。",
+    "fit": "contain",
+    "width": 1920,
+    "height": 1080
+  },
+  "license": "© 麥客不停 / MAI Unstoppable"
+}

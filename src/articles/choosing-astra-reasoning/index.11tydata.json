@@ -1,0 +1,29 @@
+{
+  "title": "如何选择 GPT-6 Astra 的推理深度",
+  "description": "从 Light 到 Ultra，按任务选择推理深度，理解子代理分工与继承规则，比较结果、时间和消耗。",
+  "slug": "choosing-astra-reasoning",
+  "lang": "zh-CN",
+  "translationKey": "choosing-astra-reasoning",
+  "publishedAt": "2026-09-10T12:04:49.074Z",
+  "updatedAt": "2026-09-10T12:04:49.074Z",
+  "authorId": "mai",
+  "status": "published",
+  "featured": false,
+  "kicker": "UNSTOPPABLE NOTES · 018",
+  "tags": [
+    "AI Native",
+    "Codex",
+    "GPT-6 Astra",
+    "推理深度",
+    "子代理"
+  ],
+  "hero": {
+    "src": "./media/hero.jpg",
+    "alt": "用旋钮和不同复杂度的路径表现推理深度选择",
+    "caption": "",
+    "fit": "contain",
+    "width": 1920,
+    "height": 1080
+  },
+  "license": "© 麥客不停 / MAI Unstoppable"
+}
