@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 讲解员说的故事，哪一句有证据？｜麥客不停 · 每日杂志 2026.12.27</title>
+<style>
+@font-face{font-family:Headline;src:url(/assets/brand/daily/fbecfacdfac33982.ttf) format('truetype');font-display:swap}
+:root{--r:#df0015;--y:#ffcf00;--i:#151515;--sub:#55514a;--rule:#c1bfb6}
+*{box-sizing:border-box}
+body{margin:0;color:var(--i);background:#fffdf6;font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main,footer{width:min(1120px,89%);margin:auto}
+header{padding-top:30px}
+p,.cover-title,h2,h3,figure{margin:0}
+.cover-title,h2,h3,.mast,.label{font:400 1em/1.2 Headline,sans-serif}
+.top,.dateline,footer{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.mast{font-size:clamp(40px,5.6vw,78px);line-height:1.12;letter-spacing:-.03em}
+.mast span{color:var(--r);margin-right:.13em;font:950 1.05em/.93 Arial,sans-serif;letter-spacing:-.075em}
+.top img{width:clamp(120px,15vw,194px);height:auto}
+.dateline{border-top:4px solid;margin-top:16px;border-bottom:1px solid;padding:7px 0;font-size:14px;line-height:1.5;font-weight:600}
+.code,.count, .idx{font:700 13px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.035em}
+.code{color:var(--r)}
+.lead,.shorts{display:grid;grid-template-columns:1fr 1fr;gap:4.3%;align-items:center}
+.lead{padding:38px 0 34px}
+.label{display:flex;align-items:center;font-size:16px;gap:11px;color:#b80013}
+.idx{position:relative;display:inline-block;font-size:15px;font-weight:900;color:var(--i);background:var(--y);padding:1px 8px;transform:skew(-8deg)}
+.cover-title{font-size:clamp(34px,4.1vw,54px);line-height:1.18;letter-spacing:-.035em;margin:19px 0}
+mark{color:inherit;background:linear-gradient(transparent 71%,var(--y) 71%,var(--y) 94%,transparent 94%)}
+article p{margin:0 0 12px;text-wrap:pretty}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:var(--r)}
+code{white-space:nowrap;font-size:.9em}a:hover{color:var(--r)}
+.source{font-size:14px;font-weight:600}
+.source::after{content:" ↗";color:var(--r)}
+svg{display:block;width:100%;height:auto}
+button{cursor:pointer;border:0;font:inherit;color:inherit;background:none;padding:0}
+button:focus-visible,a:focus-visible{outline:3px solid #1971c2;outline-offset:3px}
+.mast span{font-size:.94em;letter-spacing:-.06em}.lead{align-items:center}.lead .cover-title{font-size:clamp(34px,4vw,53px)}
+.shorts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.choice{display:flex;gap:0;justify-content:center;border:2px solid var(--i)}
+.choice button{flex:1;font-weight:700;line-height:1.35;padding:9px 2px;font-size:15px}
+.choice button[aria-pressed=true]{background:#151515;color:white}
+figcaption{font-size:14px;line-height:1.6;padding:17px 0 0;color:#554f40}
+.shorts{gap:0 7%;border-top:3px solid #151515;align-items:stretch}
+.shorts article{padding:30px 0;border-bottom:1px solid var(--rule);display:flex;flex-direction:column;align-items:start}
+.shorts a{margin-top:auto}h2{text-wrap:balance;font-size:clamp(22px,2.2vw,29px);line-height:1.35;margin:13px 0}
+.end{display:grid;grid-template-columns:22% 1fr;gap:4%;padding:30px 0 24px}
+.end .label{align-self:start;margin-top:7px}.end h2{margin-top:0}
+footer{border-top:3px solid var(--i);padding:14px 0 36px;font-size:13px;color:var(--sub);line-height:1.65}
+footer .count{color:var(--i);white-space:nowrap}.lead .source{margin-right:10px}
+@media(max-width:920px){body{font-size:16px}.choice button{font-size:13px}}
+@media(max-width:760px){
+ header,main,footer{width:90%}header{padding-top:20px}.top{gap:6px}.top img{width:28%}.mast{font-size:8.8vw}.dateline{font-size:12px;margin-top:11px;border-top-width:3px}.code{font-size:12px}
+ .lead,.shorts,.end{display:block}.lead,.end,.shorts article{padding:24px 0}.lead figure{margin:20px 5px 0 0}.lead .cover-title{font-size:clamp(31px,9.2vw,50px);margin:15px 0}
+ .end .label{margin:0 0 14px}h2{margin:13px 0 9px;font-size:23px}footer{align-items:start}.label{font-size:15px}.lead .source{margin:0 8px 0 0}
+}
+
+[hidden]{display:none!important}
+html{scroll-padding-top:300px}
+nav{display:flex;justify-content:center;gap:8px;align-items:center}
+nav a,.turn{display:inline-flex;align-items:center;gap:10px;padding:7px 15px;line-height:1.5;text-decoration:none;font-weight:650;color:#161616}
+nav a:hover,.turn:hover{background:#ffe584;color:#161616}
+nav a[aria-current=page]{color:white;background:var(--i)}
+nav a span{font:700 13px/1.4 Menlo,monospace}
+nav a[aria-current=page] span{color:var(--y)}
+.turn{font-size:15px;background:var(--y);white-space:nowrap}
+.folio{display:flex;align-items:center;justify-content:space-between;gap:18px;border-top:3px solid;padding:17px 0}
+.folio strong{font:400 21px/1.4 Headline,sans-serif}
+.folio strong span{color:#aa0012;margin-right:16px;font:700 14px/1.4 Menlo,monospace}
+footer{border-top:1px solid var(--rule)}.end .label{word-break:keep-all}
+.shorts article>div:last-child{margin-top:auto}
+.print-mast,.print-note{display:none}
+@media(max-width:760px){
+ .dateline{flex-wrap:wrap;gap:8px}
+ nav{order:3;width:100%;gap:0;background:#efede4}
+ nav a{flex:1;padding:10px 0;justify-content:center;gap:6px;font-size:14px}
+ .folio{gap:8px}.folio strong{font-size:16px}.folio strong span{display:block;margin:0;font-size:12px}
+ .turn{font-size:14px;gap:6px;padding:10px 13px}
+}
+ .scene{padding:5%;background:#a9e1de;color:#11283b;border:2px solid #151515;box-shadow:6px 6px 0 #151515}
+ #p1 .scene{background:#ffda53}#p4 .scene{background:#c8caf6}#p2 .scene{background:#cde7bf}.scene svg{margin:14px 0 17px}
+ .scene[data-view="0"] .b,.scene[data-view="1"] .a{display:none}
+ .pager{display:flex;gap:8px}.pager a:first-child:not(:only-child){background:#efede4}.pager a:first-child:not(:only-child):hover{background:#dedbd0}
+ .folio strong{font-size:17px}
+ .sheet{scroll-margin-block-start:160px}
+ .sheet .lead .cover-title{font-size:clamp(30px,3.56vw,47px)}
+ @media screen and (max-width:1000px){.dateline{display:flex;flex-wrap:wrap;gap:8px}nav{width:100%;order:3;background:#efede4;gap:0}nav a{flex:1;padding:8px 0;justify-content:center}}
+ @media screen and (max-width:760px){
+ nav a{flex-direction:column;line-height:1.25;gap:3px;font-size:14px;font-weight:700}nav a span{font-size:11px}
+ .folio strong{font-size:0}.folio strong span{font-size:12px}.pager{gap:6px}.turn{padding:10px 12px}
+ .sheet .lead .cover-title{font-size:clamp(28px,8.6vw,47px)}
+ }
+ @media print{.sheet .lead .cover-title{font-size:21pt}.scene{padding:4%}.scene svg{margin:9px 0 0}.pager{display:none}}
+@page{size:A4 portrait;margin:11mm 12mm}
+@media print{
+ body{font-size:9.25pt;line-height:1.48;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ header,main{width:100%}header{padding:0}
+ .sheet[hidden],.sheet{display:block!important}
+ .sheet + .sheet{break-before:page}
+ nav,.choice,.turn,footer,.screen-note{display:none!important}
+ .print-mast,.print-note{display:block}
+ .print-mast{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid;padding-bottom:8px}
+ .print-mast strong{font:400 24pt Headline,sans-serif}
+ .print-mast strong span{color:var(--r)}
+ .print-mast time{font-weight:bold}
+ .mast{font-size:32pt}.top img{width:120px}.dateline{margin-top:8px;padding:5px 0;font-size:10pt}
+ .lead,.shorts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5%}
+ .lead{padding:11px 0}.lead figure{margin:0 6px 0 0}.lead .cover-title{font-size:24pt;margin:10px 0}
+ .lead a.source{margin-right:7px}.source,figcaption{font-size:8.4pt}figcaption{padding-top:10px}
+ 
+ .label{font-size:10pt}.idx{font-size:9pt}.shorts article{padding:10px 0}
+ h2,.shorts h2{font-size:13pt;line-height:1.3;margin:6px 0}
+ article p{margin-bottom:5px}.end{display:grid;grid-template-columns:21% 1fr;gap:2%;padding:10px 0}
+ .end .label{margin:0}.folio{padding:7px 0 0}.folio strong{display:flex;font-size:11pt;gap:12px}
+ .folio strong span{font-size:10pt;margin:0}
+}
+
+nav a{white-space:nowrap}
+@media screen and (max-width:360px){nav a{font-size:12px}}
+@media print{.code .print-note{display:inline;color:#191919}}
+.figure-title{display:flex;align-items:center;justify-content:space-between;gap:6px;font:400 clamp(18px,1.65vw,23px)/1.3 Headline,sans-serif}
+.figure-title small{font:650 13px/1.4 -apple-system,"PingFang SC",sans-serif}
+.scene{padding:4.4%}
+.scene svg{border:1px solid #16232e;background:white;box-sizing:border-box}
+.refs{display:flex;align-items:baseline;column-gap:16px;row-gap:5px;flex-wrap:wrap;line-height:1.6}
+.refs .source{margin:0}
+.choice button:focus-visible{outline-offset:1px;outline-width:2px}
+.choice button[aria-pressed=false]:hover{background:#ffffff66}
+@media(max-width:1000px){.figure-title small{font-size:11px}.figure-title{font-size:18px}.refs{column-gap:10px}}
+@media(max-width:370px){.figure-title small{font-size:10px}.figure-title{font-size:16px}.choice button{font-size:12px}}
+@media print{
+ .figure-title{font-size:13pt}.figure-title small{font-size:8pt}
+ .scene svg{margin:9px 0 0}.refs{column-gap:10px;row-gap:0}
+ .lead .refs .source{margin:0}
+ .print-mast strong{font-size:20pt}.print-mast{padding-bottom:6px}
+ .sheet .lead .cover-title{font-size:22pt}
+ .lead{padding:12px 0 10px}
+ .end{padding:10px 0}
+ #p1 .shorts article{padding:7px 0}
+ #p1 article p{margin-bottom:4px}
+ #p1 .lead,#p1 .end{padding:8px 0}
+ #p1 .shorts h2{margin:5px 0;font-size:12.5pt}
+}
+
+.mast{margin:0}.editions{display:flex;align-items:center;gap:1.4em;margin-bottom:16px;font:600 13px/1.7 sans-serif}
+.editions a:first-child{margin-right:auto}.editions a:last-child{background:var(--y);padding:3px 9px;text-decoration:none}
+@media(max-width:390px){.editions{gap:.85em;font-size:12px}}
+@media print{.editions{display:none}}
+</style>
+<!--
+Copyright (c) , 2023 Beijing Zitiao Network Technology Co. Ltd. 
+with Reserved Font Names "Douyin", "抖音",  "抖音美好".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1
+This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.
+The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This may include source files, build scripts and documentation.
+"Reserved Font Name" refers to any names specified as such after the copyright statement(s).
+"Original Version" refers to the collection of Font Software components as distributed by the Copyright Holder(s).
+"Modified Version" refers to any derivative made by adding to, deleting, or substituting — in part or in whole — any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.
+"Author" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:
+- 1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.
+- 2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.
+- 3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.
+- 4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.
+- 5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.
+TERMINATION
+This license becomes null and void if any of the above conditions are not met.
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-->
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="麥客不停 · 每日杂志 2026-12-27，AI 专题、艺术与设计、今日要闻和综合阅读。">
+<link rel="canonical" href="https://mai-ke.vercel.app/daily/2026-12-27/">
+</head>
+<body>
+<header>
+<div class="editions"><a href="/daily/">最新一期</a>
+<a href="/daily/2026-12-27/">本期固定链接</a><a href="/daily/archive/">往期目录 ↗</a></div>
+<div class="top"><h1 class="mast"><span>MAI</span>每日杂志</h1><img eleventy:ignore src="/assets/brand/daily/6b8bc2ec17823614.png" alt="麥客不停 MAI Unstoppable"></div>
+<div class="dateline"><span class="code">第 006 期<span class="print-note">　AI 专题　01 — 06</span></span><nav aria-label="翻页"><a href="#p1"><span>01</span>AI 专题</a><a href="#p2"><span>02</span>艺术与设计</a><a href="#p3"><span>03</span>今日要闻</a><a href="#p4"><span>04</span>综合阅读</a></nav><time datetime="2026-12-27">2026.12.27 &nbsp; 星期日</time></div>
+</header>
+<main>
+<div class="sheet" id="p1" role="region" aria-label="第1页，AI 专题，第 1 至 6 篇">
+<section class="lead">
+<article>
+<div class="label"><span class="idx">01</span>博物馆　·　广州</div>
+<h2 class="cover-title">AI 讲解员说的故事，<br>哪一句<mark>有证据</mark>？</h2>
+<p>“南越王亲自接见过罗马商人”是个虚构的故事。南越王博物院一位从业者在广州的讨论会上举这个例子，演示模型可能怎样把南越王墓、丝绸之路和海上贸易串成一次会面。</p>
+<p>一条商路能说明货物怎样流动。要讲到谁见过谁，讲解员就得再拿出一份证据。下次在展厅里，可以追问一句，哪件展品能证明这次见面？</p>
+<p>今年 9 月，联合国教科文组织和国际博物馆协会公布了一项覆盖 90 个国家、400 多家博物馆的调查。57% 的受访馆已在用 AI，55% 还没有内部政策、策略或指引。</p>
+<div class="refs"><a class="source" href="https://www.chinanews.com.cn/sh/2026/12-27/10755432.shtml" rel="noreferrer" target="_blank">中新网</a><a class="source" href="https://www.unesco.org/en/articles/unesco-icom-global-survey-finds-museums-embracing-ai-governance-and-capacity-lag-behind" rel="noreferrer" target="_blank">联合国教科文组织</a></div>
+</article>
+<figure><div class="scene" data-view="0">
+<div class="figure-title">博物馆怎样用 AI<small>全球调查</small></div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" role="img" aria-label="左侧是展柜中的双耳陶瓶，右侧每个圆点代表受访馆的一个百分点" font-family="Arial,PingFang SC,sans-serif" font-weight="700"><rect x="0" y="0" width="500" height="300" rx="0" fill="#fff3c8" stroke="none" stroke-width="2"/><rect x="0" y="0" width="247" height="300" rx="0" fill="#ec8755" stroke="none" stroke-width="2"/><path d="M20 286V124a104 104 0 0 1 208 0v162Z" fill="#102432" stroke="none" stroke-width="2" stroke-linejoin="round"/><path d="M36 285V124a88 88 0 0 1 176 0v161Z" fill="#315368" stroke="none" stroke-width="2" stroke-linejoin="round"/><path d="M122 30L28 248H220L130 30Z" fill="#426b7c" stroke="none" stroke-width="2" stroke-linejoin="round"/><rect x="101" y="20" width="49" height="14" rx="5" fill="#102432" stroke="none" stroke-width="2"/><rect x="105" y="32" width="41" height="6" rx="3" fill="#fffae4" stroke="none" stroke-width="2"/><rect x="0" y="266" width="247" height="34" rx="0" fill="#c34e39" stroke="none" stroke-width="2"/><rect x="47" y="233" width="155" height="67" rx="2" fill="#f8cd8b" stroke="#102432" stroke-width="2"/><rect x="47" y="233" width="155" height="16" rx="0" fill="#102432" stroke="none" stroke-width="2"/><rect x="33" y="226" width="183" height="14" rx="2" fill="#fffae4" stroke="#102432" stroke-width="2"/><rect x="94" y="263" width="62" height="21" rx="1" fill="#fffae4" stroke="none" stroke-width="2"/><path d="M103 270h43M103 276h28" fill="none" stroke="#102432" stroke-width="2.6" stroke-linejoin="round"/><ellipse cx="124" cy="221" rx="61" ry="5" fill="#95846c" stroke="none" stroke-width="2"/><g transform="translate(124 0) rotate(0)"><g transform="scale(1 1)"><path d="M22 105C81 74 76 136 54 153" fill="none" stroke="#102432" stroke-width="16" stroke-linejoin="round"/><path d="M22 105C81 74 76 136 54 153" fill="none" stroke="#ffad5f" stroke-width="10" stroke-linejoin="round"/></g></g><g transform="translate(124 0) rotate(0)"><g transform="scale(-1 1)"><path d="M22 105C81 74 76 136 54 153" fill="none" stroke="#102432" stroke-width="16" stroke-linejoin="round"/><path d="M22 105C81 74 76 136 54 153" fill="none" stroke="#ffad5f" stroke-width="10" stroke-linejoin="round"/></g></g><path d="M96 73H152Q136 105 168 125Q208 159 150 208L155 220H93L98 208Q40 159 80 125Q112 105 96 73Z" fill="#ff9b50" stroke="#102432" stroke-width="3" stroke-linejoin="round"/><rect x="88" y="68" width="72" height="12" rx="4" fill="#ffbc2a" stroke="#102432" stroke-width="2"/><rect x="99" y="95" width="51" height="8" rx="3" fill="#102432" stroke="none" stroke-width="2"/><path d="M72 137Q123 153 176 137Q184 153 179 171Q124 189 69 171Q64 153 72 137Z" fill="#102432" stroke="none" stroke-width="2" stroke-linejoin="round"/><path d="M70 153L83 165L97 151L111 168L124 153L138 168L150 151L164 165L178 153" fill="none" stroke="#ffbc2a" stroke-width="4" stroke-linejoin="round"/><path d="M85 188Q124 199 163 188M94 211H154" fill="none" stroke="#102432" stroke-width="4" stroke-linejoin="round"/><g transform="translate(58 82) rotate(0)"><path d="M0 -12L3 -3L10 0L3 3L0 12L-3 3L-10 0L-3 -3Z" fill="#fffae4" stroke="none" stroke-width="2" stroke-linejoin="round"/></g><g transform="translate(189 108) rotate(0)"><path d="M0 -12L3 -3L10 0L3 3L0 12L-3 3L-10 0L-3 -3Z" fill="#fffae4" stroke="none" stroke-width="2" stroke-linejoin="round"/></g><g transform="translate(50 188) rotate(0)"><path d="M0 -12L3 -3L10 0L3 3L0 12L-3 3L-10 0L-3 -3Z" fill="#fffae4" stroke="none" stroke-width="2" stroke-linejoin="round"/></g><g transform="translate(192 194) rotate(0)"><path d="M0 -12L3 -3L10 0L3 3L0 12L-3 3L-10 0L-3 -3Z" fill="#fffae4" stroke="none" stroke-width="2" stroke-linejoin="round"/></g><g class="a"><text x="374" y="44" fill="#102936" font-size="23" text-anchor="middle">已经使用 AI</text><text x="374" y="107" fill="#126969" font-size="64" text-anchor="middle">57%</text><circle cx="293" cy="132.0" r="6.1" fill="#126969"/><circle cx="311" cy="132.0" r="6.1" fill="#126969"/><circle cx="329" cy="132.0" r="6.1" fill="#126969"/><circle cx="347" cy="132.0" r="6.1" fill="#126969"/><circle cx="365" cy="132.0" r="6.1" fill="#126969"/><circle cx="383" cy="132.0" r="6.1" fill="#126969"/><circle cx="401" cy="132.0" r="6.1" fill="#126969"/><circle cx="419" cy="132.0" r="6.1" fill="#126969"/><circle cx="437" cy="132.0" r="6.1" fill="#126969"/><circle cx="455" cy="132.0" r="6.1" fill="#126969"/><circle cx="293" cy="148.3" r="6.1" fill="#126969"/><circle cx="311" cy="148.3" r="6.1" fill="#126969"/><circle cx="329" cy="148.3" r="6.1" fill="#126969"/><circle cx="347" cy="148.3" r="6.1" fill="#126969"/><circle cx="365" cy="148.3" r="6.1" fill="#126969"/><circle cx="383" cy="148.3" r="6.1" fill="#126969"/><circle cx="401" cy="148.3" r="6.1" fill="#126969"/><circle cx="419" cy="148.3" r="6.1" fill="#126969"/><circle cx="437" cy="148.3" r="6.1" fill="#126969"/><circle cx="455" cy="148.3" r="6.1" fill="#126969"/><circle cx="293" cy="164.6" r="6.1" fill="#126969"/><circle cx="311" cy="164.6" r="6.1" fill="#126969"/><circle cx="329" cy="164.6" r="6.1" fill="#126969"/><circle cx="347" cy="164.6" r="6.1" fill="#126969"/><circle cx="365" cy="164.6" r="6.1" fill="#126969"/><circle cx="383" cy="164.6" r="6.1" fill="#126969"/><circle cx="401" cy="164.6" r="6.1" fill="#126969"/><circle cx="419" cy="164.6" r="6.1" fill="#126969"/><circle cx="437" cy="164.6" r="6.1" fill="#126969"/><circle cx="455" cy="164.6" r="6.1" fill="#126969"/><circle cx="293" cy="180.9" r="6.1" fill="#126969"/><circle cx="311" cy="180.9" r="6.1" fill="#126969"/><circle cx="329" cy="180.9" r="6.1" fill="#126969"/><circle cx="347" cy="180.9" r="6.1" fill="#126969"/><circle cx="365" cy="180.9" r="6.1" fill="#126969"/><circle cx="383" cy="180.9" r="6.1" fill="#126969"/><circle cx="401" cy="180.9" r="6.1" fill="#126969"/><circle cx="419" cy="180.9" r="6.1" fill="#126969"/><circle cx="437" cy="180.9" r="6.1" fill="#126969"/><circle cx="455" cy="180.9" r="6.1" fill="#126969"/><circle cx="293" cy="197.2" r="6.1" fill="#126969"/><circle cx="311" cy="197.2" r="6.1" fill="#126969"/><circle cx="329" cy="197.2" r="6.1" fill="#126969"/><circle cx="347" cy="197.2" r="6.1" fill="#126969"/><circle cx="365" cy="197.2" r="6.1" fill="#126969"/><circle cx="383" cy="197.2" r="6.1" fill="#126969"/><circle cx="401" cy="197.2" r="6.1" fill="#126969"/><circle cx="419" cy="197.2" r="6.1" fill="#126969"/><circle cx="437" cy="197.2" r="6.1" fill="#126969"/><circle cx="455" cy="197.2" r="6.1" fill="#126969"/><circle cx="293" cy="213.5" r="6.1" fill="#126969"/><circle cx="311" cy="213.5" r="6.1" fill="#126969"/><circle cx="329" cy="213.5" r="6.1" fill="#126969"/><circle cx="347" cy="213.5" r="6.1" fill="#126969"/><circle cx="365" cy="213.5" r="6.1" fill="#126969"/><circle cx="383" cy="213.5" r="6.1" fill="#126969"/><circle cx="401" cy="213.5" r="6.1" fill="#126969"/><circle cx="419" cy="213.5" r="6.1" fill="#d6c6a4"/><circle cx="437" cy="213.5" r="6.1" fill="#d6c6a4"/><circle cx="455" cy="213.5" r="6.1" fill="#d6c6a4"/><circle cx="293" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="311" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="329" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="347" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="365" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="383" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="401" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="419" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="437" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="455" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="293" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="311" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="329" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="347" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="365" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="383" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="401" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="419" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="437" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="455" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="293" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="311" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="329" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="347" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="365" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="383" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="401" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="419" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="437" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="455" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="293" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="311" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="329" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="347" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="365" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="383" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="401" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="419" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="437" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="455" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/></g><g class="b"><text x="374" y="44" fill="#102936" font-size="23" text-anchor="middle">尚无内部指引等</text><text x="374" y="107" fill="#b8321f" font-size="64" text-anchor="middle">55%</text><circle cx="293" cy="132.0" r="6.1" fill="#b8321f"/><circle cx="311" cy="132.0" r="6.1" fill="#b8321f"/><circle cx="329" cy="132.0" r="6.1" fill="#b8321f"/><circle cx="347" cy="132.0" r="6.1" fill="#b8321f"/><circle cx="365" cy="132.0" r="6.1" fill="#b8321f"/><circle cx="383" cy="132.0" r="6.1" fill="#b8321f"/><circle cx="401" cy="132.0" r="6.1" fill="#b8321f"/><circle cx="419" cy="132.0" r="6.1" fill="#b8321f"/><circle cx="437" cy="132.0" r="6.1" fill="#b8321f"/><circle cx="455" cy="132.0" r="6.1" fill="#b8321f"/><circle cx="293" cy="148.3" r="6.1" fill="#b8321f"/><circle cx="311" cy="148.3" r="6.1" fill="#b8321f"/><circle cx="329" cy="148.3" r="6.1" fill="#b8321f"/><circle cx="347" cy="148.3" r="6.1" fill="#b8321f"/><circle cx="365" cy="148.3" r="6.1" fill="#b8321f"/><circle cx="383" cy="148.3" r="6.1" fill="#b8321f"/><circle cx="401" cy="148.3" r="6.1" fill="#b8321f"/><circle cx="419" cy="148.3" r="6.1" fill="#b8321f"/><circle cx="437" cy="148.3" r="6.1" fill="#b8321f"/><circle cx="455" cy="148.3" r="6.1" fill="#b8321f"/><circle cx="293" cy="164.6" r="6.1" fill="#b8321f"/><circle cx="311" cy="164.6" r="6.1" fill="#b8321f"/><circle cx="329" cy="164.6" r="6.1" fill="#b8321f"/><circle cx="347" cy="164.6" r="6.1" fill="#b8321f"/><circle cx="365" cy="164.6" r="6.1" fill="#b8321f"/><circle cx="383" cy="164.6" r="6.1" fill="#b8321f"/><circle cx="401" cy="164.6" r="6.1" fill="#b8321f"/><circle cx="419" cy="164.6" r="6.1" fill="#b8321f"/><circle cx="437" cy="164.6" r="6.1" fill="#b8321f"/><circle cx="455" cy="164.6" r="6.1" fill="#b8321f"/><circle cx="293" cy="180.9" r="6.1" fill="#b8321f"/><circle cx="311" cy="180.9" r="6.1" fill="#b8321f"/><circle cx="329" cy="180.9" r="6.1" fill="#b8321f"/><circle cx="347" cy="180.9" r="6.1" fill="#b8321f"/><circle cx="365" cy="180.9" r="6.1" fill="#b8321f"/><circle cx="383" cy="180.9" r="6.1" fill="#b8321f"/><circle cx="401" cy="180.9" r="6.1" fill="#b8321f"/><circle cx="419" cy="180.9" r="6.1" fill="#b8321f"/><circle cx="437" cy="180.9" r="6.1" fill="#b8321f"/><circle cx="455" cy="180.9" r="6.1" fill="#b8321f"/><circle cx="293" cy="197.2" r="6.1" fill="#b8321f"/><circle cx="311" cy="197.2" r="6.1" fill="#b8321f"/><circle cx="329" cy="197.2" r="6.1" fill="#b8321f"/><circle cx="347" cy="197.2" r="6.1" fill="#b8321f"/><circle cx="365" cy="197.2" r="6.1" fill="#b8321f"/><circle cx="383" cy="197.2" r="6.1" fill="#b8321f"/><circle cx="401" cy="197.2" r="6.1" fill="#b8321f"/><circle cx="419" cy="197.2" r="6.1" fill="#b8321f"/><circle cx="437" cy="197.2" r="6.1" fill="#b8321f"/><circle cx="455" cy="197.2" r="6.1" fill="#b8321f"/><circle cx="293" cy="213.5" r="6.1" fill="#b8321f"/><circle cx="311" cy="213.5" r="6.1" fill="#b8321f"/><circle cx="329" cy="213.5" r="6.1" fill="#b8321f"/><circle cx="347" cy="213.5" r="6.1" fill="#b8321f"/><circle cx="365" cy="213.5" r="6.1" fill="#b8321f"/><circle cx="383" cy="213.5" r="6.1" fill="#d6c6a4"/><circle cx="401" cy="213.5" r="6.1" fill="#d6c6a4"/><circle cx="419" cy="213.5" r="6.1" fill="#d6c6a4"/><circle cx="437" cy="213.5" r="6.1" fill="#d6c6a4"/><circle cx="455" cy="213.5" r="6.1" fill="#d6c6a4"/><circle cx="293" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="311" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="329" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="347" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="365" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="383" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="401" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="419" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="437" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="455" cy="229.8" r="6.1" fill="#d6c6a4"/><circle cx="293" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="311" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="329" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="347" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="365" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="383" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="401" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="419" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="437" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="455" cy="246.10000000000002" r="6.1" fill="#d6c6a4"/><circle cx="293" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="311" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="329" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="347" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="365" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="383" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="401" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="419" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="437" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="455" cy="262.4" r="6.1" fill="#d6c6a4"/><circle cx="293" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="311" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="329" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="347" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="365" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="383" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="401" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="419" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="437" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/><circle cx="455" cy="278.70000000000005" r="6.1" fill="#d6c6a4"/></g></svg>
+<div class="choice" role="group" aria-label="博物馆怎样用 AI"><button type="button" aria-pressed="true">使用情况</button><button type="button" aria-pressed="false">内部规则</button></div>
+</div>
+<figcaption aria-live="polite" data-alt="55% 的受访馆没有内部 AI 政策、策略或指引。两个问题分开统计，无法据此算出有多少馆一边使用、一边缺少指引。">57% 的受访馆已经用上 AI，可能用在展厅，也可能用在后台。每个深色圆点代表一个百分点。</figcaption></figure>
+</section>
+<section class="shorts">
+<article>
+<div class="label"><span class="idx">02</span>研究　·　韩国</div>
+<h2>老师只在嘴上说过，摘要还记得吗？</h2>
+<p>一项 12 月 24 日提交的预印本挑了 395 节英、韩语课。只考老师讲过、屏幕上没写的内容，两个多模态模型看原视频能答对 72.4%，改读自己一次写成的摘要，只答对 34.1%。</p>
+<p>让模型分段做笔记再写，同样篇幅，正确率升至 48.6%，代价是要多调用几次模型。</p>
+<div class="refs"><a class="source" href="https://arxiv.org/html/2612.40574v1" rel="noreferrer" target="_blank">论文 · 表 3</a></div>
+</article>
+<article>
+<div class="label"><span class="idx">03</span>消费　·　南昌</div>
+<h2>AI 眼镜网上零售额增长了八成</h2>
+<p>12 月 26 日，商务部监测数据在南昌公布。今年前 11 个月，重点平台的智能穿戴产品网上零售额同比增长 14.5%。其中，智能手表增长 18.7%，AI 眼镜增长 83.3%。</p>
+<p>要算多卖了多少副，还得知道眼镜的成交均价变了多少。</p>
+<div class="refs"><a class="source" href="https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml" rel="noreferrer" target="_blank">中新社</a></div>
+</article>
+<article>
+<div class="label"><span class="idx">04</span>工程　·　微软</div>
+<h2>相册划得快，照片跟上了吗？</h2>
+<p>微软照片团队在 12 月 22 日的复盘里，写到用 AI 智能体重做前端时的一道测试题。滑动相册，哪怕满屏都是灰格子，帧率也能很漂亮。</p>
+<p>他们把没加载出来的缩略图数量列在帧间隔旁边。还拿同一个版本跟自己比，先测出跑两次会相差多少。</p>
+<div class="refs"><a class="source" href="https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/" rel="noreferrer" target="_blank">微软工程团队</a><a class="source" href="https://appliedmodels.cn/days/2026-12-26/" rel="noreferrer" target="_blank">26 日选读</a></div>
+</article>
+<article>
+<div class="label"><span class="idx">05</span>城市　·　北京</div>
+<h2>砂布厂和验车场改成了 AI 园区</h2>
+<p>海淀众智园启动。在京张铁路沿线，原东升砂布厂和学院路机动车检测场等旧址，改成了一座总建筑面积 23.75 万平方米的园区。</p>
+<p>办公空间约占一半。国家自然科学基金委已进驻 A 座，D 座计划留给用人工智能做科学研究的团队。</p>
+<div class="refs"><a class="source" href="https://www.chinanews.com.cn/cj/2026/12-26/10755396.shtml" rel="noreferrer" target="_blank">中新网</a></div>
+</article>
+</section>
+<article class="end">
+<div class="label"><span class="idx">06</span>教育　·　北京</div>
+<div><h2>大学生比拼 AI，企业拿来了图纸和受损文物的难题</h2>
+<p>12 月 26 日，北京市大学生“人工智能+”创新大赛举行总决赛。企业出了十道定向题，从提取图纸信息到修复文物病害，另设一道开放创作题。</p>
+<p>67 所高校组织了 2300 多支队伍报名。校内选拔后，1518 支队伍进入企业分赛场，再从中选出参加市级决赛的队伍。</p>
+<div class="refs"><a class="source" href="https://www.chinanews.com.cn/sh/2026/12-26/10755399.shtml" rel="noreferrer" target="_blank">中新网</a></div></div>
+</article>
+<div class="folio"><strong><span>01 / 04</span>下一页　艺术与设计</strong><div class="pager"><a class="turn" href="#p2">下一页 →</a></div></div>
+</div>
+<div class="sheet" id="p2" role="region" aria-label="第2页，艺术与设计，第 7 至 12 篇">
+<div class="print-mast"><strong><span>MAI</span> 每日杂志　艺术与设计</strong><time>2026.12.27　/　07 — 12</time></div>
+<section class="lead">
+<article>
+<div class="label"><span class="idx">07</span>建筑　·　英格兰</div>
+<h2 class="cover-title">车库改画室，<br>把光从<mark>屋顶</mark>引进来</h2>
+<p>画家菲奥娜·史蒂文森有时把画布铺到地上。想让画室尽量多留出挂画的墙，又让摊开的画布见光，窗该开在哪儿？</p>
+<p>在赫特福德郡，建筑师爱德华·麦肯保留了上世纪 80 年代车库的砖墙，封住朝车道的大门，把屋顶逐级抬高。高出墙头的木框架包着半透明聚碳酸酯板，日光穿过板材，柔和地散进屋里。</p>
+<p>清洗池、储物间和卫生间挪到侧边，正方形的主屋留给画架、长桌和地上的画布。拉开背面的玻璃移门，眼前是日式花园和蜂箱。</p>
+<div class="refs"><a class="source" href="https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/" rel="noreferrer" target="_blank">Dezeen</a><a class="source" href="https://www.archdaily.com/1188643/fionas-studio-edward-mccann-architecture" rel="noreferrer" target="_blank">项目图纸</a></div>
+</article>
+<figure><div class="scene" data-view="0">
+<div class="figure-title">同一圈砖墙，两种屋顶<small>侧面示意</small></div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" role="img" aria-label="沿车道向花园方向的概念剖面，展示旧车库和带阶梯形屋顶的画室" font-family="Arial,PingFang SC,sans-serif" font-weight="700"><rect x="0" y="0" width="500" height="300" rx="0" fill="#a9dfec" stroke="none" stroke-width="2"/><circle cx="85" cy="62" r="41" fill="#fff49c"/><path d="M0 197Q82 144 184 192T380 168L500 120V300H0Z" fill="#84be82" stroke="none" stroke-width="2" stroke-linejoin="round"/><path d="M469 260V76l-27.0 -22.2M469 104l36.0 -42.0" fill="none" stroke="#634129" stroke-width="9" stroke-linejoin="round"/><circle cx="469" cy="52.0" r="60" fill="#0d564b"/><circle cx="437.2" cy="77.8" r="37.2" fill="#0d564b"/><circle cx="502.6" cy="85.0" r="31.8" fill="#0d564b"/><path d="M421 260V89l-20.25 -16.65M421 117l27.0 -31.499999999999996" fill="none" stroke="#634129" stroke-width="9" stroke-linejoin="round"/><circle cx="421" cy="71.0" r="45" fill="#44895a"/><circle cx="397.15" cy="90.35" r="27.9" fill="#44895a"/><circle cx="446.2" cy="95.75" r="23.85" fill="#44895a"/><path d="M5 260V121l-28.35 -23.31M5 149l37.8 -44.099999999999994" fill="none" stroke="#634129" stroke-width="9" stroke-linejoin="round"/><circle cx="5" cy="95.8" r="63" fill="#256651"/><circle cx="-28.39" cy="122.89" r="39.06" fill="#256651"/><circle cx="40.28" cy="130.45" r="33.39" fill="#256651"/><path d="M38 260V169l-16.2 -13.32M38 197l21.599999999999998 -25.2" fill="none" stroke="#634129" stroke-width="9" stroke-linejoin="round"/><circle cx="38" cy="154.6" r="36" fill="#0d564b"/><circle cx="18.919999999999998" cy="170.08" r="22.32" fill="#0d564b"/><circle cx="58.160000000000004" cy="174.4" r="19.080000000000002" fill="#0d564b"/><rect x="0" y="244" width="500" height="56" rx="0" fill="#88bc58" stroke="none" stroke-width="2"/><path d="M0 242H174L104 300H0Z" fill="#cac4a4" stroke="none" stroke-width="2" stroke-linejoin="round"/><rect x="42" y="248" width="368" height="14" rx="0" fill="#102432" stroke="none" stroke-width="2"/><circle cx="436" cy="214" r="35" fill="#398451"/><circle cx="480" cy="221" r="52" fill="#398451"/><circle cx="490" cy="180" r="30" fill="#398451"/><circle cx="27" cy="221" r="35" fill="#398451"/><circle cx="392" cy="226" r="24" fill="#398451"/><rect x="415" y="202" width="42" height="42" rx="1" fill="#ffd26a" stroke="#102432" stroke-width="2"/><rect x="411" y="196" width="50" height="9" rx="1" fill="#fffae4" stroke="#102432" stroke-width="2"/><path d="M415 218h42M420 244v9M452 244v9M433 234h12" fill="none" stroke="#102432" stroke-width="4" stroke-linejoin="round"/><rect x="51" y="142" width="347" height="108" rx="0" fill="#b95038" stroke="#102432" stroke-width="2"/><path d="M52 152h345" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M57 152v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M96 152v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M135 152v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M174 152v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M213 152v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M252 152v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M291 152v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M330 152v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M369 152v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M52 169h345" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M75 169v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M114 169v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M153 169v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M192 169v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M231 169v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M270 169v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M309 169v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M348 169v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M387 169v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M52 186h345" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M57 186v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M96 186v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M135 186v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M174 186v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M213 186v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M252 186v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M291 186v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M330 186v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M369 186v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M52 203h345" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M75 203v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M114 203v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M153 203v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M192 203v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M231 203v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M270 203v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M309 203v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M348 203v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M387 203v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M52 220h345" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M57 220v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M96 220v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M135 220v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M174 220v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M213 220v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M252 220v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M291 220v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M330 220v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M369 220v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M52 237h345" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M75 237v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M114 237v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M153 237v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M192 237v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M231 237v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M270 237v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M309 237v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M348 237v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><path d="M387 237v12" fill="none" stroke="#943c2c" stroke-width="1.8" stroke-linejoin="round"/><rect x="36.0" y="263" width="56" height="31" rx="5" fill="#102432" stroke="none" stroke-width="2"/><text x="64" y="285" fill="#fffae4" font-size="17" text-anchor="middle">车道</text><rect x="403.0" y="263" width="56" height="31" rx="5" fill="#102432" stroke="none" stroke-width="2"/><text x="431" y="285" fill="#fffae4" font-size="17" text-anchor="middle">花园</text><g class="a"><path d="M70 143V117H175V82H276V45H393V143Z" fill="#fff9cf" stroke="#102432" stroke-width="3" stroke-linejoin="round"/><path d="M76 117V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M86 117V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M96 117V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M106 117V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M116 117V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M126 117V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M136 117V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M146 117V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M156 117V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M166 117V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><rect x="65" y="111" width="115" height="10" rx="0" fill="#102432" stroke="none" stroke-width="2"/><path d="M70 117V143" fill="none" stroke="#b95038" stroke-width="6" stroke-linejoin="round"/><path d="M181 82V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M191 82V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M201 82V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M211 82V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M221 82V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M231 82V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M241 82V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M251 82V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M261 82V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M271 82V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><rect x="170" y="76" width="111" height="10" rx="0" fill="#102432" stroke="none" stroke-width="2"/><path d="M175 82V143" fill="none" stroke="#b95038" stroke-width="6" stroke-linejoin="round"/><path d="M282 45V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M292 45V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M302 45V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M312 45V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M322 45V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M332 45V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M342 45V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M352 45V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M362 45V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M372 45V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M382 45V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><path d="M392 45V142" fill="none" stroke="#c4ded4" stroke-width="3" stroke-linejoin="round"/><rect x="271" y="39" width="127" height="10" rx="0" fill="#102432" stroke="none" stroke-width="2"/><path d="M276 45V143" fill="none" stroke="#b95038" stroke-width="6" stroke-linejoin="round"/><rect x="116" y="142" width="222" height="105" rx="0" fill="#fff7db" stroke="none" stroke-width="2"/><rect x="336" y="142" width="55" height="105" rx="0" fill="#a8dfd2" stroke="none" stroke-width="2"/><path d="M335 237Q348 182 366 212Q375 157 392 203V247H335Z" fill="#80be66" stroke="none" stroke-width="2" stroke-linejoin="round"/><path d="M336 144V247M363 144V247M391 144V247M116 144V247" fill="none" stroke="#b95038" stroke-width="8" stroke-linejoin="round"/><path d="M201 97L148 246H235L254 97Z M303 64L218 246H309L355 64Z" fill="#ffed9b" stroke="none" stroke-width="2" stroke-linejoin="round"/><path d="M50 142H398" fill="none" stroke="#102432" stroke-width="7" stroke-linejoin="round"/><path d="M218 247L245 153L277 247M245 153V247" fill="none" stroke="#102432" stroke-width="6" stroke-linejoin="round"/><rect x="210" y="160" width="72" height="60" rx="0" fill="#fffae4" stroke="#102432" stroke-width="2"/><circle cx="232" cy="179" r="11" fill="#fc5a40"/><path d="M214 204L240 180L254 198L275 176V216H214Z" fill="#238587" stroke="none" stroke-width="2" stroke-linejoin="round"/><path d="M204 220h85" fill="none" stroke="#102432" stroke-width="6" stroke-linejoin="round"/><rect x="130" y="198" width="61" height="9" rx="0" fill="#b95038" stroke="#102432" stroke-width="2"/><path d="M138 207v40M183 207v40" fill="none" stroke="#102432" stroke-width="5" stroke-linejoin="round"/><rect x="139" y="181" width="13" height="17" rx="0" fill="#0d564b" stroke="none" stroke-width="2"/><path d="M142 182l-5 -15 M148 184l6 -15" fill="none" stroke="#b95038" stroke-width="3" stroke-linejoin="round"/><rect x="147.0" y="16" width="124" height="31" rx="5" fill="#102432" stroke="none" stroke-width="2"/><text x="209" y="38" fill="#fffae4" font-size="17" text-anchor="middle">半透明采光板</text><path d="M243 49L255 59L246 59M255 59v-9" fill="none" stroke="#102432" stroke-width="2.8" stroke-linejoin="round"/><rect x="224.0" y="263" width="56" height="31" rx="5" fill="#fffae4" stroke="none" stroke-width="2"/><text x="252" y="285" fill="#102432" font-size="17" text-anchor="middle">画室</text></g><g class="b"><rect x="42" y="132" width="366" height="14" rx="0" fill="#102432" stroke="none" stroke-width="2"/><rect x="62" y="146" width="301" height="101" rx="0" fill="#d38f67" stroke="none" stroke-width="2"/><rect x="63" y="146" width="19" height="101" rx="0" fill="#bab8a9" stroke="none" stroke-width="2"/><rect x="80" y="146" width="7" height="101" rx="0" fill="#102432" stroke="none" stroke-width="2"/><path d="M63 154h16" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><path d="M63 166h16" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><path d="M63 178h16" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><path d="M63 190h16" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><path d="M63 202h16" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><path d="M63 214h16" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><path d="M63 226h16" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><path d="M63 238h16" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><path d="M114 226V201Q114 191 137 188L165 186L196 158H267L300 190L323 197V226Z" fill="#ffbc2a" stroke="#102432" stroke-width="3" stroke-linejoin="round"/><path d="M180 186L200 165H223V186Z M233 165H263L287 186H233Z" fill="#a9dfec" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><circle cx="159" cy="227" r="20" fill="#102432"/><circle cx="159" cy="227" r="9" fill="#fffae4"/><circle cx="279" cy="227" r="20" fill="#102432"/><circle cx="279" cy="227" r="9" fill="#fffae4"/><rect x="195.0" y="63" width="90" height="31" rx="5" fill="#102432" stroke="none" stroke-width="2"/><text x="240" y="85" fill="#fffae4" font-size="17" text-anchor="middle">原有屋顶</text><path d="M240 98v25l-6 -6M240 123l6 -6" fill="none" stroke="#102432" stroke-width="3" stroke-linejoin="round"/><rect x="224.0" y="263" width="56" height="31" rx="5" fill="#fffae4" stroke="none" stroke-width="2"/><text x="252" y="285" fill="#102432" font-size="17" text-anchor="middle">车库</text></g></svg>
+<div class="choice" role="group" aria-label="同一圈砖墙，两种屋顶"><button type="button" aria-pressed="true">画室</button><button type="button" aria-pressed="false">旧车库</button></div>
+</div>
+<figcaption aria-live="polite" data-alt="旧车库的大门朝向车道。改建时封住这一面，保留砖墙，把大块玻璃留给花园一侧。示意图不按比例绘制。">屋顶往花园方向逐级抬起，日光透过高处的半透明板进入画室。画架周围留出整片地面。</figcaption></figure>
+</section>
+<section class="shorts">
+<article>
+<div class="label"><span class="idx">08</span>绘画　·　长沙</div>
+<h2>战国画师把朱砂调进了炭墨</h2>
+<p>子弹库战国帛书第一卷已运到湖南省博物馆。馆方 26 日公布，研究人员对照摹本、检测颜料，发现画师混用朱砂和炭墨，画出了深红和紫褐两种颜色。</p>
+<p>另外两卷也有新发现。用近红外光给残片拍照，研究人员看到了肉眼看不见的 40 多处字迹。</p>
+<div class="refs"><a class="source" href="https://www.chinanews.com.cn/sh/2026/12-26/10755387.shtml" rel="noreferrer" target="_blank">中新网</a></div>
+</article>
+<article>
+<div class="label"><span class="idx">09</span>音乐　·　几内亚</div>
+<h2>第四代乐手上台，老乐手还在带排练</h2>
+<p>圣诞演出前一天，几内亚乐团 Bembeya Jazz National 的年轻人和前辈坐在一起调乐器。负责指挥、听他们合奏、再给意见的，是 83 岁的塞古·迪亚巴特。</p>
+<p>和他一起上台的年轻人已经是乐团第四代。他说，许多跟自己演了三四十年的老伙伴都已离世。</p>
+<div class="refs"><a class="source" href="https://www.africanews.com/2026/12/26/in-guinea-bembeya-jazz-nationals-legend-is-passing-down-to-the-next-generation/" rel="noreferrer" target="_blank">非洲新闻台</a></div>
+</article>
+<article>
+<div class="label"><span class="idx">10</span>住宅　·　哥伦比亚</div>
+<h2>客厅和餐桌之间，留一小块露天花园</h2>
+<p>在麦德林山坡上，5 Sólidos 工作室给一栋混凝土住宅开了个长圆形的洞。人从客厅走到餐厅，绕过一圈弧形玻璃，里面的植物能直接淋到雨。</p>
+<p>从楼上看，底层的 L 形只剩一笔。三间卧室排在一起，另一翼的屋顶成了主卧外的露台。</p>
+<div class="refs"><a class="source" href="https://www.dezeen.com/2026/12/26/casa-flecto-medellin-colombia-5-solidos/" rel="noreferrer" target="_blank">Dezeen</a></div>
+</article>
+<article>
+<div class="label"><span class="idx">11</span>诗歌　·　肯尼亚</div>
+<h2>她把难民追求梦想的难处写成诗</h2>
+<p>南苏丹诗人莱莱·帕思贾尔住在难民营。半岛电视台 26 日报道，她在肯尼亚一家戏剧学院获评“年度诗人”。</p>
+<p>她用诗替和自己一样流离失所的人发声。一个人有了想做的事，从说出心愿到有机会去做，中间会遇到多少阻碍？这是她写的题目。</p>
+<div class="refs"><a class="source" href="https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya" rel="noreferrer" target="_blank">半岛电视台现场</a></div>
+</article>
+</section>
+<article class="end">
+<div class="label"><span class="idx">12</span>新书　·　厦门</div>
+<div><h2>沿着一栋栋房子，写下台湾 150 年的建筑史</h2>
+<p>黄庄巍用了十年整理两岸和海外的原始文献，又多次到台湾实地考察。26 日在厦门大学发布的《台湾近现代建筑史》近 140 万字，从 1840 年写到 1990 年，以 1945 年为界分成两卷。</p>
+<p>读者除了能看到房屋样式怎么变，还能顺着营建制度这条线，了解当时的人按什么规矩盖房。</p>
+<div class="refs"><a class="source" href="https://www.chinanews.com.cn/sh/2026/12-26/10755364.shtml" rel="noreferrer" target="_blank">中新网</a></div></div>
+</article>
+<div class="folio"><strong><span>02 / 04</span>下一页　今日要闻</strong><div class="pager"><a class="turn" href="#p1">← 上一页</a><a class="turn" href="#p3">下一页 →</a></div></div>
+</div>
+<div class="sheet" id="p3" role="region" aria-label="第3页，今日要闻，第 13 至 18 篇">
+<div class="print-mast"><strong><span>MAI</span> 每日杂志　今日要闻</strong><time>2026.12.27　/　13 — 18</time></div>
+<section class="lead">
+<article>
+<div class="label"><span class="idx">13</span>消费　·　英国</div>
+<h2 class="cover-title">节礼日逛街的人，<br>到傍晚<mark>同比少了 11%</mark></h2>
+<p>12 月 26 日中午，英国商场还比去年节礼日同期多迎来 6% 的客流。到下午五点，商场的累计客流已经比去年同期少了 2%。</p>
+<p>把商业街和零售园区也算上，差距更大。客流监测公司 MRI Software 的数据显示，全英零售场所的累计客流，中午同比少 0.2%，下午五点少 11%。商业街降幅最大，达到 15.5%。</p>
+<p>这两次统计，都跟去年同一时刻比。下午仍有人进店，只是没能跟上去年的脚步。至于收银台的进账是多是少，光数进门的人还看不出来。</p>
+<div class="refs"><a class="source" href="https://www.bbc.co.uk/news/articles/cvy00939y8ydo" rel="noreferrer" target="_blank">英国广播公司</a></div>
+</article>
+<figure><div class="scene" data-view="0">
+<div class="figure-title">节礼日，商场客流变了吗？<small>英国时间</small></div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" role="img" aria-label="店面时钟和两组客流同比条形图，色条从零刻度向左表示减少，向右表示增加" font-family="Arial,PingFang SC,sans-serif" font-weight="700"><rect x="0" y="0" width="500" height="300" rx="0" fill="#fdf6dd" stroke="none" stroke-width="2"/><rect x="0" y="0" width="164" height="300" rx="0" fill="#72b3c0" stroke="none" stroke-width="2"/><rect x="0" y="97" width="164" height="175" rx="0" fill="#00625e" stroke="none" stroke-width="2"/><rect x="0" y="271" width="164" height="29" rx="0" fill="#599092" stroke="none" stroke-width="2"/><rect x="11" y="146" width="93" height="107" rx="1" fill="#f8bf72" stroke="#102432" stroke-width="2"/><rect x="112" y="146" width="44" height="125" rx="1" fill="#a7e5d9" stroke="#102432" stroke-width="2"/><rect x="0" y="78" width="164" height="30" rx="0" fill="#102432" stroke="none" stroke-width="2"/><text x="82" y="100" fill="#fffae4" font-size="22" text-anchor="middle">26  DEC</text><rect x="0.0" y="108" width="20.6" height="25" rx="0" fill="#ec4c35" stroke="none" stroke-width="2"/><circle cx="10.25" cy="133" r="10.25" fill="#ec4c35"/><rect x="20.5" y="108" width="20.6" height="25" rx="0" fill="#fff4ce" stroke="none" stroke-width="2"/><circle cx="30.75" cy="133" r="10.25" fill="#fff4ce"/><rect x="41.0" y="108" width="20.6" height="25" rx="0" fill="#ec4c35" stroke="none" stroke-width="2"/><circle cx="51.25" cy="133" r="10.25" fill="#ec4c35"/><rect x="61.5" y="108" width="20.6" height="25" rx="0" fill="#fff4ce" stroke="none" stroke-width="2"/><circle cx="71.75" cy="133" r="10.25" fill="#fff4ce"/><rect x="82.0" y="108" width="20.6" height="25" rx="0" fill="#ec4c35" stroke="none" stroke-width="2"/><circle cx="92.25" cy="133" r="10.25" fill="#ec4c35"/><rect x="102.5" y="108" width="20.6" height="25" rx="0" fill="#fff4ce" stroke="none" stroke-width="2"/><circle cx="112.75" cy="133" r="10.25" fill="#fff4ce"/><rect x="123.0" y="108" width="20.6" height="25" rx="0" fill="#ec4c35" stroke="none" stroke-width="2"/><circle cx="133.25" cy="133" r="10.25" fill="#ec4c35"/><rect x="143.5" y="108" width="20.6" height="25" rx="0" fill="#fff4ce" stroke="none" stroke-width="2"/><circle cx="153.75" cy="133" r="10.25" fill="#fff4ce"/><rect x="114" y="229" width="40" height="39" rx="0" fill="#102432" stroke="none" stroke-width="2"/><circle cx="146" cy="213" r="3" fill="#102432"/><path d="M14 230L66 148M68 194L92 156" fill="none" stroke="#ffe4a1" stroke-width="4" stroke-linejoin="round"/><g transform="translate(57 192) rotate(-9)"><rect x="-36" y="-21" width="72" height="42" rx="1" fill="#fc5a40" stroke="#102432" stroke-width="2"/><text x="0" y="9" fill="#fffae4" font-size="25" text-anchor="middle">SALE</text></g><path d="M24 246v-7a10 10 0 0 1 20 0v8M59 243v-8a8 8 0 0 1 16 0v7" fill="none" stroke="#102432" stroke-width="4" stroke-linejoin="round"/><rect x="14" y="243" width="43" height="35" rx="0" fill="#ffbc2a" stroke="#102432" stroke-width="2"/><rect x="53" y="240" width="31" height="42" rx="0" fill="#fb6043" stroke="#102432" stroke-width="2"/><text x="314" y="38" fill="#102936" font-size="21" text-anchor="middle">累计客流同比变化</text><path d="M189 56H477" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><path d="M358 94V253" fill="none" stroke="#a39d8a" stroke-width="2" stroke-linejoin="round"/><text x="358" y="279" fill="#102936" font-size="17" text-anchor="middle">0</text><text x="225" y="279" fill="#102936" font-size="17" text-anchor="middle">−12%</text><text x="446" y="279" fill="#102936" font-size="17" text-anchor="middle">+8%</text><g class="a"><circle cx="82" cy="40" r="32" fill="#102432"/><circle cx="82" cy="40" r="28" fill="#fffae4"/><path d="M82 40V17" fill="none" stroke="#102432" stroke-width="4" stroke-linejoin="round"/><circle cx="82" cy="40" r="4" fill="#fc5a40"/><path d="M82 40V23" fill="none" stroke="#fc5a40" stroke-width="5" stroke-linejoin="round"/><text x="192" y="93" fill="#102432" font-size="19" text-anchor="start">全部零售场所</text><text x="476" y="93" fill="#c43c25" font-size="28" text-anchor="end">−0.2%</text><rect x="226" y="109" width="220" height="25" rx="0" fill="#e5dfc9" stroke="none" stroke-width="2"/><rect x="355.8" y="109" width="2.2" height="25" rx="0" fill="#c43c25" stroke="none" stroke-width="2"/><path d="M358 105v33" fill="none" stroke="#102432" stroke-width="2.2" stroke-linejoin="round"/><text x="192" y="182" fill="#102432" font-size="19" text-anchor="start">购物中心</text><text x="476" y="182" fill="#087165" font-size="28" text-anchor="end">+6%</text><rect x="226" y="198" width="220" height="25" rx="0" fill="#e5dfc9" stroke="none" stroke-width="2"/><rect x="358" y="198" width="66" height="25" rx="0" fill="#087165" stroke="none" stroke-width="2"/><path d="M358 194v33" fill="none" stroke="#102432" stroke-width="2.2" stroke-linejoin="round"/></g><g class="b"><circle cx="82" cy="40" r="32" fill="#102432"/><circle cx="82" cy="40" r="28" fill="#fffae4"/><path d="M82 40V17" fill="none" stroke="#102432" stroke-width="4" stroke-linejoin="round"/><circle cx="82" cy="40" r="4" fill="#fc5a40"/><path d="M82 40L91 56" fill="none" stroke="#fc5a40" stroke-width="5" stroke-linejoin="round"/><text x="192" y="93" fill="#102432" font-size="19" text-anchor="start">全部零售场所</text><text x="476" y="93" fill="#c43c25" font-size="28" text-anchor="end">−11%</text><rect x="226" y="109" width="220" height="25" rx="0" fill="#e5dfc9" stroke="none" stroke-width="2"/><rect x="237" y="109" width="121" height="25" rx="0" fill="#c43c25" stroke="none" stroke-width="2"/><path d="M358 105v33" fill="none" stroke="#102432" stroke-width="2.2" stroke-linejoin="round"/><text x="192" y="182" fill="#102432" font-size="19" text-anchor="start">购物中心</text><text x="476" y="182" fill="#c43c25" font-size="28" text-anchor="end">−2%</text><rect x="226" y="198" width="220" height="25" rx="0" fill="#e5dfc9" stroke="none" stroke-width="2"/><rect x="336" y="198" width="22" height="25" rx="0" fill="#c43c25" stroke="none" stroke-width="2"/><path d="M358 194v33" fill="none" stroke="#102432" stroke-width="2.2" stroke-linejoin="round"/></g></svg>
+<div class="choice" role="group" aria-label="节礼日，商场客流变了吗？"><button type="button" aria-pressed="true">截至中午</button><button type="button" aria-pressed="false">截至下午五点</button></div>
+</div>
+<figcaption aria-live="polite" data-alt="截至下午五点，全部零售场所客流比去年同期少 11%，购物中心少了 2%。每次都从当天开始累计。">截至中午，全部零售场所客流比去年同期少 0.2%，其中购物中心多 6%。色条向左是减少，向右是增加。</figcaption></figure>
+</section>
+<section class="shorts">
+<article>
+<div class="label"><span class="idx">14</span>防汛　·　巴拉圭</div>
+<h2>小镇唯一的公路受洪水威胁，居民自愿撤离</h2>
+<p>巴拉圭河水位上涨，阿尔韦迪镇唯一的对外公路可能中断。总统府 26 日宣布，政府正协调军警，帮助愿意提前离开的居民撤出。</p>
+<p>这次预防性疏散采取自愿方式。对居民来说，即便家门口还没进水，离开的时间也要看那条路还能通多久。</p>
+<div class="refs"><a class="source" href="https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding" rel="noreferrer" target="_blank">半岛电视台及法新社</a></div>
+</article>
+<article>
+<div class="label"><span class="idx">15</span>选举　·　塞尔维亚</div>
+<h2>学生名单推举化学教授竞选总统</h2>
+<p>塞尔维亚定于当地时间 12 月 27 日举行总统选举，约 640 万人有投票资格。今年 10 月，改革派“学生名单”已在议会选举中大胜。</p>
+<p>这次代表该团体参选的是化学教授拉多米尔·赛契奇。他主张推动塞尔维亚加入欧盟的进程。</p>
+<div class="refs"><a class="source" href="https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote" rel="noreferrer" target="_blank">法国 24 台</a></div>
+</article>
+<article>
+<div class="label"><span class="idx">16</span>交通　·　海南</div>
+<h2>隧道两洞合计 16.5 公里，开车走多远？</h2>
+<p>什运至白沙高速公路鹦哥岭隧道及连接线 26 日通车。报道中的 16542 米，把左线的 8282 米和右线的 8260 米加在了一起。开车穿山只走其中一洞，约 8.3 公里。</p>
+<p>从白沙县城往海口、三亚方向走，通行时间平均能省约 40 分钟。</p>
+<div class="refs"><a class="source" href="https://www.chinanews.com.cn/cj/2026/12-26/10755324.shtml" rel="noreferrer" target="_blank">中新网</a></div>
+</article>
+<article>
+<div class="label"><span class="idx">17</span>人口　·　台湾</div>
+<h2>今年前 11 个月，6.5% 的新生儿随母姓</h2>
+<p>一位接受公视采访的母亲说，自己的姓在日本很少见，女儿就跟了她的姓。台湾今年前 11 个月的出生登记里，随母姓的比例为 6.5%，随父姓的为 93.4%。</p>
+<p>把统计范围缩小到父母双方共同约定姓氏的家庭，随母姓的比例为 3.9%。</p>
+<div class="refs"><a class="source" href="https://news.pts.org.tw/article/841771" rel="noreferrer" target="_blank">公视新闻</a></div>
+</article>
+</section>
+<article class="end">
+<div class="label"><span class="idx">18</span>养老　·　上海</div>
+<div><h2>老人最想找人陪诊，平台每天却只接到十几单</h2>
+<p>浦东民政部门 2023 年走访 36 个街镇，问了 2800 多位老人，陪诊助医排在需求首位。次年平台开通服务，央视近日调查发现，每天的陪诊订单只有十几单。</p>
+<p>在杨浦区殷行街道，另一支助老团队发现，约一半客户是先找了居委会，再经人介绍过来的。</p>
+<div class="refs"><a class="source" href="https://www.chinanews.com.cn/sh/2026/12-27/10755430.shtml" rel="noreferrer" target="_blank">央视《新闻调查》</a></div></div>
+</article>
+<div class="folio"><strong><span>03 / 04</span>下一页　综合阅读</strong><div class="pager"><a class="turn" href="#p2">← 上一页</a><a class="turn" href="#p4">下一页 →</a></div></div>
+</div>
+<div class="sheet" id="p4" role="region" aria-label="第4页，综合阅读，第 19 至 24 篇">
+<div class="print-mast"><strong><span>MAI</span> 每日杂志　综合阅读</strong><time>2026.12.27　/　19 — 24</time></div>
+<section class="lead">
+<article>
+<div class="label"><span class="idx">19</span>田野　·　福建光泽</div>
+<h2 class="cover-title">一斤蜂蜜贵了一倍，<br>一箱蜂能<mark>多卖钱</mark>吗？</h2>
+<p>在桃林村，吴金发举起一块蜜脾，整面都封了盖。当地蜂农如今等蜜酿熟才取。一斤蜜从 60 元涨到 120 元，一箱蜂却从能取 30 多斤蜜，变成只取 10 到 20 斤。</p>
+<p>变化藏在多出来的一层木箱里。以前蜜蜂在同一个平箱里育幼、储蜜，取蜜时容易混进没熟的蜜。现在上面加一层叫“继箱”的储蜜区，把蜂蜜和幼虫分开。</p>
+<p>按吴金发报的价，过去一箱能卖 1800 多元，如今是 1200 到 2400 元。碰上只收 10 斤的一箱，即使每斤卖到双倍，也赶不上从前。</p>
+<div class="refs"><a class="source" href="https://www.chinanews.com.cn/sh/2026/12-26/10755328.shtml" rel="noreferrer" target="_blank">中新网现场</a></div>
+</article>
+<figure><div class="scene" data-view="0">
+<div class="figure-title">一箱蜂的收入账<small>桃林村</small></div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" role="img" aria-label="蜂箱示意图和按当地蜂农提供的产量与单价估算的销售额" font-family="Arial,PingFang SC,sans-serif" font-weight="700"><rect x="0" y="0" width="500" height="300" rx="0" fill="#f9f1d8" stroke="none" stroke-width="2"/><rect x="0" y="0" width="241" height="300" rx="0" fill="#b6d9ef" stroke="none" stroke-width="2"/><circle cx="50" cy="57" r="36" fill="#fff699"/><path d="M0 178Q74 119 140 164Q204 124 241 126V300H0Z" fill="#67ab7d" stroke="none" stroke-width="2" stroke-linejoin="round"/><path d="M0 171Q93 216 149 188Q206 169 241 207V300H0Z" fill="#45825a" stroke="none" stroke-width="2" stroke-linejoin="round"/><path d="M12 149v24" fill="none" stroke="#0d564b" stroke-width="3" stroke-linejoin="round"/><circle cx="19" cy="149" r="5" fill="#fffae4"/><circle cx="14" cy="156" r="5" fill="#fffae4"/><circle cx="6" cy="153" r="5" fill="#fffae4"/><circle cx="6" cy="145" r="5" fill="#fffae4"/><circle cx="14" cy="142" r="5" fill="#fffae4"/><circle cx="12" cy="149" r="4" fill="#ffbc2a"/><path d="M219 167v24" fill="none" stroke="#0d564b" stroke-width="3" stroke-linejoin="round"/><circle cx="226" cy="167" r="5" fill="#fffae4"/><circle cx="221" cy="174" r="5" fill="#fffae4"/><circle cx="213" cy="171" r="5" fill="#fffae4"/><circle cx="213" cy="163" r="5" fill="#fffae4"/><circle cx="221" cy="160" r="5" fill="#fffae4"/><circle cx="219" cy="167" r="4" fill="#ffbc2a"/><path d="M24 204v24" fill="none" stroke="#0d564b" stroke-width="3" stroke-linejoin="round"/><circle cx="31" cy="204" r="5" fill="#fffae4"/><circle cx="26" cy="211" r="5" fill="#fffae4"/><circle cx="18" cy="208" r="5" fill="#fffae4"/><circle cx="18" cy="200" r="5" fill="#fffae4"/><circle cx="26" cy="197" r="5" fill="#fffae4"/><circle cx="24" cy="204" r="4" fill="#ffbc2a"/><path d="M218 239v24" fill="none" stroke="#0d564b" stroke-width="3" stroke-linejoin="round"/><circle cx="225" cy="239" r="5" fill="#fffae4"/><circle cx="220" cy="246" r="5" fill="#fffae4"/><circle cx="212" cy="243" r="5" fill="#fffae4"/><circle cx="212" cy="235" r="5" fill="#fffae4"/><circle cx="220" cy="232" r="5" fill="#fffae4"/><circle cx="218" cy="239" r="4" fill="#ffbc2a"/><path d="M37 272v24" fill="none" stroke="#0d564b" stroke-width="3" stroke-linejoin="round"/><circle cx="44" cy="272" r="5" fill="#fffae4"/><circle cx="39" cy="279" r="5" fill="#fffae4"/><circle cx="31" cy="276" r="5" fill="#fffae4"/><circle cx="31" cy="268" r="5" fill="#fffae4"/><circle cx="39" cy="265" r="5" fill="#fffae4"/><circle cx="37" cy="272" r="4" fill="#ffbc2a"/><path d="M196 282v24" fill="none" stroke="#0d564b" stroke-width="3" stroke-linejoin="round"/><circle cx="203" cy="282" r="5" fill="#fffae4"/><circle cx="198" cy="289" r="5" fill="#fffae4"/><circle cx="190" cy="286" r="5" fill="#fffae4"/><circle cx="190" cy="278" r="5" fill="#fffae4"/><circle cx="198" cy="275" r="5" fill="#fffae4"/><circle cx="196" cy="282" r="4" fill="#ffbc2a"/><ellipse cx="119" cy="272" rx="74" ry="9" fill="#0d564b" stroke="none" stroke-width="2"/><path d="M64 234V272M177 234V272" fill="none" stroke="#102432" stroke-width="12" stroke-linejoin="round"/><rect x="34" y="235" width="174" height="13" rx="0" fill="#e48f41" stroke="#102432" stroke-width="2"/><rect x="44" y="159" width="154" height="77" rx="1" fill="#e8923f" stroke="#102432" stroke-width="2"/><rect x="54" y="167" width="134" height="51" rx="2" fill="#ffd960" stroke="#102432" stroke-width="2"/><rect x="102" y="223" width="38" height="9" rx="0" fill="#102432" stroke="none" stroke-width="2"/><g class="a"><rect x="44" y="88" width="154" height="71" rx="0" fill="#e8923f" stroke="#102432" stroke-width="2"/><rect x="54" y="96" width="134" height="51" rx="2" fill="#ffbc2a" stroke="#102432" stroke-width="2"/><g transform="translate(65.0 111) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(65.0 129) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(80.8 119) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(80.8 137) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(96.6 111) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(96.6 129) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(112.4 119) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(112.4 137) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(128.2 111) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(128.2 129) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(144.0 119) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(144.0 137) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(159.8 111) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(159.8 129) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(175.60000000000002 119) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(175.60000000000002 137) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffc323" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(65.0 182) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(65.0 200) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(80.8 190) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(80.8 208) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(96.6 182) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(96.6 200) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(112.4 190) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(112.4 208) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(128.2 182) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(128.2 200) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(144.0 190) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(144.0 208) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(159.8 182) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(159.8 200) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(175.60000000000002 190) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(175.60000000000002 208) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><rect x="32" y="74" width="178" height="14" rx="2" fill="#102432" stroke="none" stroke-width="2"/><path d="M36 74l16 -14h138l16 14Z" fill="#c74933" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><g transform="translate(153 35) rotate(-18)"><ellipse cx="-6" cy="-14" rx="8" ry="13" fill="#fffae4" stroke="#102432" stroke-width="2"/><ellipse cx="7" cy="-14" rx="8" ry="13" fill="#fffae4" stroke="#102432" stroke-width="2"/><ellipse cx="0" cy="0" rx="21" ry="12" fill="#ffbc2a" stroke="#102432" stroke-width="2"/><path d="M-10 -10V10M1 -12V12" fill="none" stroke="#102432" stroke-width="6" stroke-linejoin="round"/><circle cx="17" cy="0" r="9" fill="#102432"/><circle cx="19" cy="-2" r="2" fill="#fffae4"/><path d="M17 -7l4 -9M21 -7l7 -6" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/></g><g transform="translate(50 68) rotate(15)"><ellipse cx="-6" cy="-14" rx="8" ry="13" fill="#fffae4" stroke="#102432" stroke-width="2"/><ellipse cx="7" cy="-14" rx="8" ry="13" fill="#fffae4" stroke="#102432" stroke-width="2"/><ellipse cx="0" cy="0" rx="21" ry="12" fill="#ffbc2a" stroke="#102432" stroke-width="2"/><path d="M-10 -10V10M1 -12V12" fill="none" stroke="#102432" stroke-width="6" stroke-linejoin="round"/><circle cx="17" cy="0" r="9" fill="#102432"/><circle cx="19" cy="-2" r="2" fill="#fffae4"/><path d="M17 -7l4 -9M21 -7l7 -6" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/></g><rect x="93.0" y="106" width="56" height="31" rx="5" fill="#102432" stroke="none" stroke-width="2"/><text x="121" y="128" fill="#fffae4" font-size="17" text-anchor="middle">储蜜</text><rect x="93.0" y="177" width="56" height="31" rx="5" fill="#102432" stroke="none" stroke-width="2"/><text x="121" y="199" fill="#fffae4" font-size="17" text-anchor="middle">育幼</text><text x="370" y="40" fill="#102936" font-size="23" text-anchor="middle">现在 · 加继箱</text><path d="M260 56H481" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><text x="261" y="92" fill="#102432" font-size="18" text-anchor="start">取蜜</text><text x="482" y="92" fill="#102432" font-size="23" text-anchor="end">10 到 20 斤</text><text x="261" y="134" fill="#102432" font-size="18" text-anchor="start">单价</text><text x="482" y="134" fill="#102432" font-size="22" text-anchor="end">120 元 / 斤</text><rect x="256" y="160" width="228" height="118" rx="5" fill="#102432" stroke="none" stroke-width="2"/><text x="370" y="199" fill="#fffae4" font-size="19" text-anchor="middle">一箱蜂蜜的售价</text><text x="370" y="248" fill="#ffbc2a" font-size="27" text-anchor="middle">1200—2400 元</text></g><g class="b"><g transform="translate(65.0 182) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(65.0 200) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(80.8 190) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(80.8 208) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(96.6 182) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(96.6 200) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(112.4 190) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(112.4 208) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#fff1c5" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(128.2 182) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffaf19" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(128.2 200) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffaf19" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(144.0 190) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffaf19" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(144.0 208) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffaf19" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(159.8 182) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffaf19" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(159.8 200) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffaf19" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(175.60000000000002 190) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffaf19" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><g transform="translate(175.60000000000002 208) rotate(0)"><path d="M-10 0L-5 -8.7H5L10 0L5 8.7H-5Z" fill="#ffaf19" stroke="#a65b25" stroke-width="1.7" stroke-linejoin="round"/></g><rect x="32" y="145" width="178" height="14" rx="2" fill="#102432" stroke="none" stroke-width="2"/><path d="M36 145l16 -14h138l16 14Z" fill="#c74933" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><g transform="translate(98 79) rotate(-20)"><ellipse cx="-6" cy="-14" rx="8" ry="13" fill="#fffae4" stroke="#102432" stroke-width="2"/><ellipse cx="7" cy="-14" rx="8" ry="13" fill="#fffae4" stroke="#102432" stroke-width="2"/><ellipse cx="0" cy="0" rx="21" ry="12" fill="#ffbc2a" stroke="#102432" stroke-width="2"/><path d="M-10 -10V10M1 -12V12" fill="none" stroke="#102432" stroke-width="6" stroke-linejoin="round"/><circle cx="17" cy="0" r="9" fill="#102432"/><circle cx="19" cy="-2" r="2" fill="#fffae4"/><path d="M17 -7l4 -9M21 -7l7 -6" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/></g><g transform="translate(192 102) rotate(20)"><ellipse cx="-6" cy="-14" rx="8" ry="13" fill="#fffae4" stroke="#102432" stroke-width="2"/><ellipse cx="7" cy="-14" rx="8" ry="13" fill="#fffae4" stroke="#102432" stroke-width="2"/><ellipse cx="0" cy="0" rx="21" ry="12" fill="#ffbc2a" stroke="#102432" stroke-width="2"/><path d="M-10 -10V10M1 -12V12" fill="none" stroke="#102432" stroke-width="6" stroke-linejoin="round"/><circle cx="17" cy="0" r="9" fill="#102432"/><circle cx="19" cy="-2" r="2" fill="#fffae4"/><path d="M17 -7l4 -9M21 -7l7 -6" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/></g><rect x="67.5" y="177" width="107" height="31" rx="5" fill="#102432" stroke="none" stroke-width="2"/><text x="121" y="199" fill="#fffae4" font-size="17" text-anchor="middle">育幼和储蜜</text><text x="370" y="40" fill="#102936" font-size="23" text-anchor="middle">以前 · 平箱</text><path d="M260 56H481" fill="none" stroke="#102432" stroke-width="2" stroke-linejoin="round"/><text x="261" y="92" fill="#102432" font-size="18" text-anchor="start">取蜜</text><text x="482" y="92" fill="#102432" font-size="23" text-anchor="end">30 多斤</text><text x="261" y="134" fill="#102432" font-size="18" text-anchor="start">单价</text><text x="482" y="134" fill="#102432" font-size="22" text-anchor="end">60 元 / 斤</text><rect x="256" y="160" width="228" height="118" rx="5" fill="#102432" stroke="none" stroke-width="2"/><text x="370" y="199" fill="#fffae4" font-size="19" text-anchor="middle">一箱蜂蜜的售价</text><text x="370" y="248" fill="#ffbc2a" font-size="27" text-anchor="middle">1800 多元</text></g></svg>
+<div class="choice" role="group" aria-label="一箱蜂的收入账"><button type="button" aria-pressed="true">加一层继箱</button><button type="button" aria-pressed="false">原来的平箱</button></div>
+</div>
+<figcaption aria-live="polite" data-alt="以前一箱收 30 多斤，按每斤 60 元算能卖 1800 多元。两笔账都假设全部卖出，尚未扣成本。">多加一层，幼虫和蜜分开。按每斤 120 元算，收 15 斤能卖 1800 元，还没赶上过去一箱的收入。</figcaption></figure>
+</section>
+<section class="shorts">
+<article>
+<div class="label"><span class="idx">20</span>职业　·　印度</div>
+<h2>她第一次学开车，就坐进了四驱车</h2>
+<p>清晨，游客渡过登瓦河，到萨特普拉老虎保护区找老虎。来接他们的司机桑吉塔·索兰基今年 24 岁，家就在保护区外的村庄。</p>
+<p>参加中央邦面向女性的旅游就业培训前，她从没开过车。她在四驱车上学会驾驶，从 2022 年起就带游客进林子。</p>
+<div class="refs"><a class="source" href="https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists" rel="noreferrer" target="_blank">卫报</a></div>
+</article>
+<article>
+<div class="label"><span class="idx">21</span>古生物　·　北京</div>
+<h2>查化石资料，能找到 30 多万件标本</h2>
+<p>古生物学家卢静 26 日在讲座上介绍，开放共享的“深骨”数据库已经收录 30 多万件脊椎动物标本的信息。</p>
+<p>查到一件标本和看清它的内部构造是两步。要看骨头里面，研究人员还会用高精度 CT 扫描，再把一层层切面重建成三维模型。</p>
+<div class="refs"><a class="source" href="https://www.chinanews.com.cn/sh/2026/12-26/10755357.shtml" rel="noreferrer" target="_blank">中新网</a></div>
+</article>
+<article>
+<div class="label"><span class="idx">22</span>板球　·　南非</div>
+<h2>球场边的泡沫广告牌下，藏着金属地钉</h2>
+<p>英格兰队长乔·鲁特在南非森图里恩扑出去拦球，起身时捂住了右臂。场边围了一圈三角形泡沫广告垫，垫子底下却有金属钉把边界绳固定在地上。</p>
+<p>据英国广播公司报道，球场计划在第二天比赛开始前拆掉这些地钉。</p>
+<div class="refs"><a class="source" href="https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o" rel="noreferrer" target="_blank">英国广播公司体育</a></div>
+</article>
+<article>
+<div class="label"><span class="idx">23</span>手艺　·　西藏</div>
+<h2>在牧场的石头上画棋盘</h2>
+<p>边巴次仁小时候跟着爷爷下棋，找块平石，用炭笔画线，再捡几颗黑白石子就能开局。多年后，他和同伴到阿里调查，找到一块前人刻在石头上的十七路“密芒”棋盘。</p>
+<p>如今每周六下午三点半到五点半，拉萨的公益藏棋课上，老人和孩子还会坐下来对弈。</p>
+<div class="refs"><a class="source" href="https://www.chinanews.com.cn/sh/2026/12-26/10755347.shtml" rel="noreferrer" target="_blank">中新网</a></div>
+</article>
+</section>
+<article class="end">
+<div class="label"><span class="idx">24</span>自然　·　意大利</div>
+<div><h2>把鹿迁到新家后，研究人员等来了十二只小鹿</h2>
+<p>意大利研究人员把梅索拉鹿迁到南部卡拉布里亚的塞雷山区，给每只放归的鹿戴上无线电项圈，再用林间的自动相机寻找幼鹿。</p>
+<p>今年 10 月底又一批 17 只鹿放归前，当地约有 35 只鹿，其中 12 只生在这里。有些母鹿抵达前已经怀孕，另一些在新家交配，随后产仔。</p>
+<div class="refs"><a class="source" href="https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe" rel="noreferrer" target="_blank">卫报</a></div></div>
+</article>
+<div class="folio"><strong><span>04 / 04</span>本期共二十四篇</strong><div class="pager"><a class="turn" href="#p3">← 上一页</a><a class="turn" href="#p1">回到首页</a></div></div>
+</div>
+</main>
+<footer><span>麥客不停　·　截至北京时间 12 月 27 日 08:05，选自过去 24 小时的报道，另附近期研究、技术复盘与项目资料。</span><span class="count">27 DEC 26</span></footer>
+<script>
+const pages=[...document.querySelectorAll('.sheet')];
+const links=[...document.querySelectorAll('nav a')];
+const issue=document.title.split('｜').pop();
+document.querySelectorAll('.scene').forEach(panel=>{
+ const text=panel.nextElementSibling;
+ const labels=[text.textContent,text.dataset.alt];
+ const options=panel.querySelectorAll('.choice button');
+ options.forEach((btn,n)=>btn.addEventListener('click',()=>{
+   panel.dataset.view=String(n);
+   options.forEach((opt,i)=>opt.setAttribute('aria-pressed',String(i===n)));
+   text.textContent=labels[n];
+ }));
+});
+function currentPage(){
+ return Math.max(0,pages.findIndex(page=>'#'+page.id===location.hash));
+}
+function showPage(focus){
+ const number=currentPage();
+ pages.forEach((page,n)=>{
+   page.hidden=n!==number;
+   if(n===number)links[n].setAttribute('aria-current','page');
+   else links[n].removeAttribute('aria-current');
+ });
+ document.title=pages[number].querySelector('.cover-title').textContent+'｜'+issue;
+ if(focus)links[number].focus({preventScroll:true});
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',()=>showPage(true));
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||e.target.closest('input,textarea,select,button,[contenteditable]'))return;
+ const step=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+ const target=pages[currentPage()+step];
+ if(step&&target){e.preventDefault();location.hash=target.id;}
+});
+showPage(false);
+</script></body></html>
